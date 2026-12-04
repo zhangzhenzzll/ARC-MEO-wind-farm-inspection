@@ -1,0 +1,8 @@
+removed component,blocks,v5_better,ties,ablation_better,p,rank_biserial,var_part_change_median_pct,energy_change_kJ_mean,p_holm,verdict
+no CRR current,90,58,0,32,0.009845856299181433,0.313,0.801,10.9,0.0590751377950886,no detectable effect
+no branch current,90,47,0,43,0.21898298873968047,0.149,0.471,31.8,0.8759319549587219,no detectable effect
+no CRR operator,90,82,0,8,2.3867536635521014e-13,0.889,2.37,206.8,1.670727564486471e-12,component helps
+no operator credit,90,40,0,50,0.24245134100074417,-0.142,-0.113,-37.5,0.8759319549587219,no detectable effect
+no structural coupling,90,49,0,41,0.6107545853724592,0.062,0.27,-5.1,1.0,no detectable effect
+no diversity survivor rule,90,40,0,50,0.08468065143632872,-0.209,-0.379,-34.1,0.4234032571816436,no detectable effect
+no elite VND,90,45,0,45,0.7037683158367872,-0.046,-0.0,-21.4,1.0,no detectable effect

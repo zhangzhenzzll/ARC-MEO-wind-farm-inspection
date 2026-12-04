@@ -1,0 +1,27 @@
+instance_id,kind,site,size,layout,task_count,K,certificate,build_s
+0,zone,beech_ridge__z3,12,5,108,9,not proven,17.1
+1,zone,beech_ridge__z3,12,6,108,9,not proven,9.43
+2,zone,beech_ridge__z5,12,5,204,17,not proven,27.04
+3,zone,beech_ridge__z5,12,6,204,17,not proven,27.01
+4,zone,beech_ridge__z7,12,5,108,9,not proven,8.37
+5,zone,beech_ridge__z7,12,6,108,9,not proven,8.49
+6,zone,bingham__z8,12,5,168,12,not proven,10.89
+7,zone,bingham__z8,12,6,168,12,not proven,10.89
+8,zone,north_sky_river__z2,12,5,144,12,not proven,13.96
+9,zone,north_sky_river__z2,12,6,144,12,not proven,14.0
+10,zone,north_sky_river__z4,12,5,144,12,not proven,16.32
+11,zone,north_sky_river__z4,12,6,144,12,not proven,15.86
+12,zone,north_sky_river__z5,12,5,156,12,proven infeasible,14.52
+13,zone,north_sky_river__z5,12,6,156,12,proven infeasible,14.07
+14,zone,north_sky_river__z6,12,5,144,12,not proven,15.85
+15,zone,north_sky_river__z6,12,6,144,12,not proven,14.78
+16,zone,north_sky_river__z7,12,5,156,12,not proven,17.12
+17,zone,north_sky_river__z7,12,6,156,12,not proven,16.99
+18,zone,north_sky_river__z8,12,5,156,12,not proven,16.34
+19,zone,north_sky_river__z8,12,6,156,12,not proven,15.8
+20,zone,north_sky_river__z9,12,5,144,12,not proven,15.77
+21,zone,north_sky_river__z9,12,6,144,12,not proven,15.1
+22,scaled,locust_ridge,104,6,104,8,not proven,4.07
+23,scaled,locust_ridge,104,7,104,8,not proven,4.02
+24,scaled,locust_ridge,156,6,156,12,not proven,8.05
+25,scaled,locust_ridge,156,7,156,12,not proven,7.81

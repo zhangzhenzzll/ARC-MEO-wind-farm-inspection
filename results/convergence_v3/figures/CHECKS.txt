@@ -1,0 +1,2 @@
+traces: 26 runs; trace ends at reported result: 182/182
+final values equal to the authoritative run: 182/182

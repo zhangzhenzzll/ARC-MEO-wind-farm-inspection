@@ -1,0 +1,49 @@
+build_s,dem_shape,dropped_turbines,fleet_size,layout_variant,objective_evaluation_budget,physical_turbines,route_capacity,site_key,status,support_candidates,task_count,tasks_without_admissible_support,terrain_library_from_cache,terrain_library_s,viewpoint_and_radio_library_s,views,views_per_turbine,zone,zone_index
+0.13,"[83, 108]",[],2,0,3200,8,16,beech_ridge__z1,included,10,32,0,True,0.007,0.067,4,4,beech_ridge__z1,0
+0.26,"[83, 108]",[],4,0,6400,8,16,beech_ridge__z1,included,10,64,0,True,0.001,0.199,8,8,beech_ridge__z1,0
+0.21,"[180, 117]",[],2,0,3200,8,16,beech_ridge__z2,excluded: structurally infeasible (task without admissible support),10,32,11,True,0.001,0.067,4,4,beech_ridge__z2,1
+0.34,"[180, 117]",[],4,0,6400,8,16,beech_ridge__z2,excluded: structurally infeasible (task without admissible support),10,64,20,True,0.001,0.193,8,8,beech_ridge__z2,1
+0.41,"[145, 140]",[],3,0,3600,9,12,beech_ridge__z3,included,10,36,0,True,0.001,0.099,4,4,beech_ridge__z3,2
+0.55,"[145, 140]",[],6,0,7200,9,12,beech_ridge__z3,included,10,72,0,True,0.001,0.229,8,8,beech_ridge__z3,2
+0.22,"[112, 148]",[],2,0,3200,8,16,beech_ridge__z4,included,10,32,0,True,0.004,0.096,4,4,beech_ridge__z4,3
+0.28,"[112, 148]",[],4,0,6400,8,16,beech_ridge__z4,included,10,64,0,True,0.001,0.154,8,8,beech_ridge__z4,3
+0.37,"[129, 156]","[""T34""]",4,0,6400,16,16,beech_ridge__z5,included,10,64,0,True,0.002,0.161,4,4,beech_ridge__z5,4
+0.85,"[129, 156]",[],17,0,13600,17,8,beech_ridge__z5,included,21,136,0,True,0.002,0.622,8,8,beech_ridge__z5,4
+0.41,"[118, 170]",[],2,0,3200,8,16,beech_ridge__z6,included,10,32,0,True,0.001,0.068,4,4,beech_ridge__z6,5
+0.46,"[118, 170]",[],4,0,6400,8,16,beech_ridge__z6,included,10,64,0,True,0.002,0.163,8,8,beech_ridge__z6,5
+0.27,"[154, 112]",[],3,0,3600,9,12,beech_ridge__z7,included,10,36,0,True,0.001,0.075,4,4,beech_ridge__z7,6
+0.5,"[154, 112]",[],6,0,7200,9,12,beech_ridge__z7,included,10,72,0,True,0.002,0.269,8,8,beech_ridge__z7,6
+0.11,"[125, 65]",[],2,0,2800,7,14,bingham__z1,included,10,28,0,True,0.001,0.058,4,4,bingham__z1,7
+0.18,"[125, 65]",[],4,0,5600,7,14,bingham__z1,included,10,56,0,True,0.001,0.133,8,8,bingham__z1,7
+0.18,"[114, 153]",[],2,0,2800,7,14,bingham__z2,included,10,28,0,True,0.001,0.059,4,4,bingham__z2,8
+0.28,"[114, 153]",[],4,0,5600,7,14,bingham__z2,included,10,56,0,True,0.001,0.135,8,8,bingham__z2,8
+,,,,,,,,,not instantiated: too few tasks for >= 2 UAVs at 8-16 tasks each; use more views per turbine,,,,,,,4,,bingham__z3,9
+0.1,"[90, 72]",[],2,0,2400,3,12,bingham__z3,included,10,24,0,True,0.001,0.058,8,8,bingham__z3,9
+0.12,"[127, 104]",[],2,0,1600,4,8,bingham__z4,included,10,16,0,True,0.001,0.036,4,4,bingham__z4,10
+0.18,"[127, 104]",[],2,0,3200,4,16,bingham__z4,included,10,32,0,True,0.003,0.122,8,8,bingham__z4,10
+0.17,"[111, 71]",[],2,0,2800,7,14,bingham__z5,included,10,28,0,True,0.001,0.081,4,4,bingham__z5,11
+0.22,"[111, 71]",[],4,0,5600,7,14,bingham__z5,included,10,56,0,True,0.001,0.134,8,8,bingham__z5,11
+0.16,"[104, 88]",[],2,0,2800,7,14,bingham__z6,included,10,28,0,True,0.001,0.077,4,4,bingham__z6,12
+0.21,"[104, 88]",[],4,0,5600,7,14,bingham__z6,included,10,56,0,True,0.001,0.135,8,8,bingham__z6,12
+0.14,"[145, 74]",[],2,0,2800,7,14,bingham__z7,included,10,28,0,True,0.001,0.059,4,4,bingham__z7,13
+0.23,"[145, 74]",[],4,0,5600,7,14,bingham__z7,included,10,56,0,True,0.001,0.161,8,8,bingham__z7,13
+0.22,"[140, 117]",[],4,0,5600,14,14,bingham__z8,included,10,56,0,True,0.002,0.115,4,4,bingham__z8,14
+0.42,"[140, 117]",[],8,0,11200,14,14,bingham__z8,included,12,112,0,True,0.002,0.304,8,8,bingham__z8,14
+0.13,"[140, 111]",[],2,0,2400,6,12,north_sky_river__z1,included,10,24,0,True,0.001,0.051,4,4,north_sky_river__z1,15
+0.23,"[140, 111]",[],4,0,4800,6,12,north_sky_river__z1,included,10,48,0,True,0.001,0.133,8,8,north_sky_river__z1,15
+0.24,"[100, 151]",[],4,0,4800,12,12,north_sky_river__z2,included,10,48,0,True,0.002,0.134,4,4,north_sky_river__z2,16
+0.43,"[100, 151]",[],8,0,9600,12,12,north_sky_river__z2,included,12,96,0,True,0.002,0.354,8,8,north_sky_river__z2,16
+0.19,"[114, 137]",[],2,0,2800,7,14,north_sky_river__z3,included,10,28,0,True,0.001,0.06,4,4,north_sky_river__z3,17
+0.26,"[114, 137]",[],4,0,5600,7,14,north_sky_river__z3,included,10,56,0,True,0.001,0.174,8,8,north_sky_river__z3,17
+0.22,"[104, 148]",[],4,0,4800,12,12,north_sky_river__z4,included,10,48,0,True,0.001,0.099,4,4,north_sky_river__z4,18
+0.44,"[104, 148]",[],8,0,9600,12,12,north_sky_river__z4,included,12,96,0,True,0.004,0.292,8,8,north_sky_river__z4,18
+0.3,"[120, 163]",[],4,0,5200,13,13,north_sky_river__z5,included,10,52,0,True,0.002,0.14,4,4,north_sky_river__z5,19
+0.55,"[120, 163]",[],8,0,10400,13,13,north_sky_river__z5,included,12,104,0,True,0.002,0.376,8,8,north_sky_river__z5,19
+0.3,"[161, 143]",[],4,0,4800,12,12,north_sky_river__z6,included,10,48,0,True,0.002,0.129,4,4,north_sky_river__z6,20
+0.48,"[161, 143]",[],8,0,9600,12,12,north_sky_river__z6,included,12,96,0,True,0.002,0.345,8,8,north_sky_river__z6,20
+0.3,"[128, 128]",[],4,0,5200,13,13,north_sky_river__z7,included,10,52,0,True,0.004,0.146,4,4,north_sky_river__z7,21
+0.48,"[128, 128]",[],8,0,10400,13,13,north_sky_river__z7,included,12,104,0,True,0.002,0.379,8,8,north_sky_river__z7,21
+0.3,"[131, 116]",[],4,0,5200,13,13,north_sky_river__z8,included,10,52,0,True,0.002,0.141,4,4,north_sky_river__z8,22
+0.47,"[131, 116]",[],8,0,10400,13,13,north_sky_river__z8,included,12,104,0,True,0.002,0.361,8,8,north_sky_river__z8,22
+0.22,"[105, 111]",[],4,0,4800,12,12,north_sky_river__z9,included,10,48,0,True,0.001,0.098,4,4,north_sky_river__z9,23
+0.39,"[105, 111]",[],8,0,9600,12,12,north_sky_river__z9,included,12,96,0,True,0.002,0.295,8,8,north_sky_river__z9,23

@@ -1,0 +1,1516 @@
+{
+ "fileType": "Plan",
+ "version": 1,
+ "groundStation": "QGroundControl",
+ "geoFence": {
+  "circles": [],
+  "polygons": [],
+  "version": 2
+ },
+ "rallyPoints": {
+  "points": [],
+  "version": 2
+ },
+ "mission": {
+  "cruiseSpeed": 9.0,
+  "hoverSpeed": 9.0,
+  "firmwareType": 12,
+  "vehicleType": 2,
+  "version": 2,
+  "plannedHomePosition": [
+   40.8080117,
+   -76.3055131,
+   0
+  ],
+  "items": [
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 22,
+    "doJumpId": 1,
+    "frame": 3,
+    "params": [
+     0.0,
+     0.0,
+     0.0,
+     null,
+     40.8080117,
+     -76.3055131,
+     124.2024047967929
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 178,
+    "doJumpId": 2,
+    "frame": 2,
+    "params": [
+     1.0,
+     9.0,
+     -1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 3,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8080909,
+     -76.3054092,
+     124.58199999999994
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 4,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8083143,
+     -76.3050509,
+     125.21499999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 5,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8089846,
+     -76.3039761,
+     116.0929999999999
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 6,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.809208,
+     -76.3036178,
+     110.44699999999995
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 7,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8096548,
+     -76.3029013,
+     86.33799999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 8,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8098782,
+     -76.302543,
+     95.17599999999999
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 9,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8101016,
+     -76.3021848,
+     98.90699999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 10,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8103251,
+     -76.3018265,
+     84.21099999999996
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 11,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8109953,
+     -76.3007517,
+     15.0
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 12,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8114422,
+     -76.3000352,
+     36.53699999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 13,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8121124,
+     -76.2989603,
+     51.337999999999965
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 14,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8130061,
+     -76.2975273,
+     57.16199999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 15,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8132295,
+     -76.297169,
+     55.88499999999999
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 16,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8138997,
+     -76.2960942,
+     92.28000000000003
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 17,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8143466,
+     -76.2953776,
+     105.41299999999995
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 18,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8154636,
+     -76.2935863,
+     117.118
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 19,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8161339,
+     -76.2925115,
+     118.75000000000006
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 20,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8170275,
+     -76.2910784,
+     125.97899999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 21,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.816994,
+     -76.2910736,
+     125.94053724818508
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 22,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.816994,
+     -76.2910736,
+     170.05840724144429
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 23,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     90.0,
+     40.816994,
+     -76.2910789,
+     128.73340724144424
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 24,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     90.0,
+     40.816994,
+     -76.2910789,
+     141.7834072414443
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 25,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.816994,
+     -76.2910736,
+     170.05840724144429
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 26,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.816994,
+     -76.2910736,
+     125.94053724818508
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 27,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8170275,
+     -76.2910784,
+     125.97899999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 28,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.817251,
+     -76.2907201,
+     123.2469999999999
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 29,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.817251,
+     -76.2892871,
+     132.301
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 30,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.817251,
+     -76.2871374,
+     129.77899999999994
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 31,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8179212,
+     -76.2860626,
+     133.96199999999993
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 32,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8185914,
+     -76.2849878,
+     114.52799999999996
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 33,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8192617,
+     -76.283913,
+     82.57999999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 34,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8194851,
+     -76.2835547,
+     75.017
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 35,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.819393,
+     -76.2833756,
+     84.40779132334586
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 36,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.819393,
+     -76.2833756,
+     132.34972901244015
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 37,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     135.57530135095857,
+     40.8196145,
+     -76.2833809,
+     146.4872290124402
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 38,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     146.15393853359618,
+     40.8197168,
+     -76.2833809,
+     153.01222901244017
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 39,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8198557,
+     -76.283096,
+     132.34972901244015
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 40,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     204.08803322409133,
+     40.8197168,
+     -76.2829061,
+     153.01222901244017
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 41,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     213.161060401999,
+     40.8196145,
+     -76.2829061,
+     146.4872290124402
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 42,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     326.838939598001,
+     40.8191715,
+     -76.2829061,
+     146.4872290124402
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 43,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     335.91196677590864,
+     40.8190692,
+     -76.2829061,
+     153.01222901244017
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 44,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8189303,
+     -76.283096,
+     132.34972901244015
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 45,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     33.846061466403825,
+     40.8190692,
+     -76.2833809,
+     153.01222901244017
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 46,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     44.424698649041424,
+     40.8191715,
+     -76.2833809,
+     146.4872290124402
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 47,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.819393,
+     -76.2833756,
+     132.34972901244015
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 48,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.819393,
+     -76.2833756,
+     84.40779132334586
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 49,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8194851,
+     -76.2835547,
+     75.017
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 50,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8199319,
+     -76.2828382,
+     57.361999999999966
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 51,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8199319,
+     -76.2824799,
+     62.68299999999999
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 52,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8206022,
+     -76.2814051,
+     41.072
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 53,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8206022,
+     -76.2806886,
+     50.233000000000004
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 54,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8208256,
+     -76.2803303,
+     43.27499999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 55,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.820911,
+     -76.2803776,
+     37.71872150356336
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 56,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.820911,
+     -76.2803776,
+     84.50586712508886
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 57,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     33.846061466403825,
+     40.8205872,
+     -76.2803829,
+     105.16836712508888
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 58,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8204483,
+     -76.280098,
+     84.50586712508886
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 59,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     335.91196677590864,
+     40.8205872,
+     -76.2799081,
+     105.16836712508888
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 60,
+    "frame": 3,
+    "params": [
+     30.0,
+     1.5,
+     0.0,
+     326.83893959800105,
+     40.8206895,
+     -76.2799081,
+     98.6433671250889
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 61,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.820911,
+     -76.2801191,
+     119.78222901725104
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 62,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.820911,
+     -76.2803776,
+     84.50586712508886
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 63,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.820911,
+     -76.2803776,
+     37.71872150356336
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 64,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8208256,
+     -76.2803303,
+     43.27499999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 65,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8197085,
+     -76.2821217,
+     82.90099999999995
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 66,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8190383,
+     -76.2831965,
+     110.11399999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 67,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8185914,
+     -76.283913,
+     120.77299999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 68,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8179212,
+     -76.2849878,
+     127.34999999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 69,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8161339,
+     -76.287854,
+     120.53699999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 70,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.815687,
+     -76.2885705,
+     113.57099999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 71,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8152402,
+     -76.2892871,
+     101.60600000000005
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 72,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8147934,
+     -76.2900036,
+     93.76299999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 73,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.81457,
+     -76.2903619,
+     92.95200000000006
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 74,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.81457,
+     -76.2910784,
+     91.62099999999992
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 75,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8138997,
+     -76.2921532,
+     85.243
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 76,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8136763,
+     -76.2925115,
+     73.29499999999996
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 77,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8136763,
+     -76.2928698,
+     61.585999999999956
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 78,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8134529,
+     -76.293228,
+     57.829999999999984
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 79,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8116656,
+     -76.2960942,
+     59.63899999999995
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 80,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8112187,
+     -76.2968107,
+     67.23199999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 81,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8105485,
+     -76.2978855,
+     72.20399999999995
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 82,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8103251,
+     -76.2982438,
+     81.76099999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 83,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8101016,
+     -76.2986021,
+     97.34800000000001
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 84,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8098782,
+     -76.2989603,
+     107.52100000000002
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 85,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.809208,
+     -76.3000352,
+     120.68099999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 86,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8085377,
+     -76.30111,
+     124.031
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 87,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8085377,
+     -76.3014682,
+     124.36899999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 88,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8083143,
+     -76.3018265,
+     123.30599999999998
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 89,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8083143,
+     -76.3043344,
+     125.46499999999997
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 90,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8080909,
+     -76.3046927,
+     125.13499999999993
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 91,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8080909,
+     -76.3054092,
+     124.58199999999994
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 16,
+    "doJumpId": 92,
+    "frame": 3,
+    "params": [
+     0.0,
+     3.0,
+     0.0,
+     null,
+     40.8080117,
+     -76.3055131,
+     124.2024047967929
+    ]
+   },
+   {
+    "type": "SimpleItem",
+    "autoContinue": true,
+    "command": 21,
+    "doJumpId": 93,
+    "frame": 3,
+    "params": [
+     0.0,
+     0.0,
+     0.0,
+     null,
+     40.8080117,
+     -76.3055131,
+     0.0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "specified_utc": "2026-12-03T08:40:06Z",
+ "sha256": {
+  "python/run_alns_confirmatory_v3.py": "53bf5944bdad1d7462e41da3e9288dbd86f68c5bdbea41ad25252f9b99ab29ba",
+  "python/analyze_alns_confirmatory_v3.py": "885e36c607b2e6d6b79d5cc79fd643aa1d27a00a96d46f6a687462bafe720205",
+  "protocol/ALNS_CONFIRMATORY_S11_PROTOCOL.md": "9f20d3c0022fac7158dd484015f519fb5950cfceac25e7df1a84a9d81d116221"
+ },
+ "soft_sha256_at_registration": {
+  "python/revision_methods.py": "2f19cf8a2f95c22d1dfc2d934ccfba12ec98acdc4046e225af7b3713823ec155",
+  "python/site_zones.py": "e9e014480e43991e8beeea9e32bb6b2cd21e2c93e8864f873cd789891200d4b8"
+ }
+}

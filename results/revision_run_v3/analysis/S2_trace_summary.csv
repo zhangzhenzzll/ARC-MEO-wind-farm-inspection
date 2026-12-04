@@ -1,0 +1,3 @@
+comparator,blocks,both_feasible_at_v5_time,v5_better_at_equal_time,other_better_at_equal_time,p_equal_time,reaches_v5_value_within_its_budget,median_time_ratio_to_reach_v5
+Standard ALNS (equal FE),351,340,128,135,0.5630923524211249,232,0.10430806279298843
+v5 without current,351,343,143,127,0.0008730238085944024,208,0.3620037508405106

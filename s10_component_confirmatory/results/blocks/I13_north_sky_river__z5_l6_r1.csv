@@ -1,0 +1,2 @@
+stage,instance_id,kind,site,zone,layout_variant,run,seed,evaluator,task_count,uav_count_K,views,status
+S10,13,zone,north_sky_river,north_sky_river__z5,6,1,1423001,v3,156,12,12,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))

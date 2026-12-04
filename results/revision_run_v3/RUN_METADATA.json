@@ -1,0 +1,17 @@
+{
+ "utc": "2026-11-23T10:38:37Z",
+ "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+ "platform": "Windows-10-10.0.19045-SP0",
+ "processor": "Intel64 Family 6 Model 63 Stepping 2, GenuineIntel",
+ "cpu_count": 12,
+ "workers": 8,
+ "numpy": "2.3.5",
+ "scipy": "1.17.0",
+ "evaluator": "v3",
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "ortools": "9.15.6755"
+}

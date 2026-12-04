@@ -1,0 +1,43 @@
+{
+ "registered_utc": "2026-11-03T03:40:25Z",
+ "statement": "Sites selected and data frozen before any optimisation run on them. ARC-MEO v4 and evaluator v2 hashes are in config/evaluator_v2_manifest.json.",
+ "sites": {
+  "beech_ridge": {
+   "dem_elevation_m.csv": "ecd72ebae9a929de65bba89dcb25404cc5a0c3f7d410003e5322f92b39ea942b",
+   "dem_latitude.csv": "aa76de2053913faf2855fb526d9f2213d7f886e3f97b44caf67e82fcd49320ae",
+   "dem_longitude.csv": "2225ff802f5b80ffeff84a4222381053c2e17f6f3ff1a6fdfcbee50f94c045a7",
+   "raw_osm.xml": "41e091718068bb7dd5248308decf6bbe37945ede7b09ac82afef559cdd5e2500",
+   "raw_usgs_3dep.tif": "2ca09b0a29d80a4ffef435b2c4875b8be848ff2c006af0820a2b91886c91609c",
+   "raw_uswtdb.json": "7d557f5688e6981c8c59c2f747584f3f38c8b957979583647d9d0dfe224a4ae9",
+   "roads_osm.csv": "9d32e7068bfd448b7f7adc75a606de4ba2a7f9cf7694ca151eee5613483bd08a",
+   "source_checksums.sha256": "c5df21eb4abc4503dd3e62a0f5ade5065bf62749477516f67f47a82ad3bafeca",
+   "source_manifest.json": "fc36c30d6a307e6e417dbc766ca84151532f40a03693e52c73dd66ecd92c73b2",
+   "turbines_uswtdb.csv": "67db992c25e1fbd63df359862267e8429d4e1f5f10ee703dd861a40026c21793"
+  },
+  "bingham": {
+   "dem_elevation_m.csv": "d045cdd89eae2d52c565a158236c19ec16b6bf1bc1286266b006724191e0ba30",
+   "dem_latitude.csv": "7f8af54b616ee39273c3665685e7952b4acf57a45f48b2fd1c4c2a98ae6b1013",
+   "dem_longitude.csv": "87a682be300114e6b822fa130558a1af3f011a2c51960dedd14955fe3037d76c",
+   "raw_osm.xml": "c4366141f10ead2774003bb363358c4f43b15a031d85719d431e2b03e8a131e1",
+   "raw_usgs_3dep.tif": "3685e303d72da44244358887712a864a3580ddcd749707170177d1d52362397d",
+   "raw_uswtdb.json": "6508bdc97e29c65e0a2a20a4ed3036454a2e5af4be8be4674081fcf3e00e669a",
+   "roads_osm.csv": "a7df931b8484e555f423d930c0e688c652cb85a4e95c3a842561374bb0779af2",
+   "source_checksums.sha256": "f6d03a02acf74488b406bb698a80873dc9929d146ef30872b32cbd4c8c9c05fe",
+   "source_manifest.json": "316238581ec272683d0b00c1b7e5b51b60dbc435d6475e0950d5f91fd63f9909",
+   "turbines_uswtdb.csv": "5b98073e28f2c484dd8e5b6f0505a78e54307617c9b21e36b4dc01f175ec15e4"
+  },
+  "north_sky_river": {
+   "dem_elevation_m.csv": "6687ca6b4cd509d83a33b78c3cfc45f4956952316c94b350109e4aed6c8cbee9",
+   "dem_latitude.csv": "93e0f59d825e64ee4e6a91748c35eff10e3e8842aea2362816c728f8eb3d5753",
+   "dem_longitude.csv": "22d8f0c9276b6c58041de28d1593c6eb786745b8e8a38608f76bdb1d7b13b2ab",
+   "raw_osm.xml": "4928535772d567b88ae294c7707733e59bd5461b83dd46792a149b0f4e7acad4",
+   "raw_usgs_3dep.tif": "a0d8788aef1ef636cb4a7557304f3678f3cc5a7fe2892f0c62c0c1f0b65065f7",
+   "raw_uswtdb.json": "b6b2fbae4d4fabb174f24f9d5eb1e85318c84e2b9068f763c6d4da740268cbfa",
+   "roads_osm.csv": "ccdd13c988e8e401238b2ce87f6225cdf7ffbffa88158547fdd6ddb69fd88a98",
+   "source_checksums.sha256": "fa8666ff00d771bf7fe4085adaf1777eafff2b6a2b90c8d5796620d926f88835",
+   "source_manifest.json": "9b60677a1fd08c7615d12049ec08051be7c3c3fb2ec0c02c7baa4f3b258b5579",
+   "turbines_uswtdb.csv": "b993078580bc6cf99c230d091665bf46a65267779fa7d73d02a3f3376d7ce288"
+  }
+ },
+ "registration_sha256": "0e78582c8d2ffd6dc07d55d3433887594e4918f26fdb6213431de73d08fe8f8d"
+}

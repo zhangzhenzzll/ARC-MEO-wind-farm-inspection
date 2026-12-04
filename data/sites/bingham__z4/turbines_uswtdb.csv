@@ -1,0 +1,5 @@
+turbine_id,case_id,p_name,p_year,p_tnum,p_cap,t_manu,t_model,t_cap,t_hh,t_rd,t_ttlh,t_conf_loc,xlong,ylat
+T18,3053216,Bingham Wind,2016,56,184.8,Vestas,V112-3.3,3300,94.0,112.0,150.0,3,-69.72251,45.09914
+T19,3053217,Bingham Wind,2016,56,184.8,Vestas,V112-3.3,3300,94.0,112.0,150.0,3,-69.71847,45.10021
+T20,3052522,Bingham Wind,2016,56,184.8,Vestas,V112-3.3,3300,94.0,112.0,150.0,3,-69.71776,45.10323
+T21,3052523,Bingham Wind,2016,56,184.8,Vestas,V112-3.3,3300,94.0,112.0,150.0,3,-69.70044,45.11683

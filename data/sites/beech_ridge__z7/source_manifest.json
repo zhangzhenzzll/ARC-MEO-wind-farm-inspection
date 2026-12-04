@@ -1,0 +1,27 @@
+{
+ "derived_from": "beech_ridge",
+ "zone": 7,
+ "zones_in_site": 7,
+ "turbines": 9,
+ "turbine_ids": [
+  "T50",
+  "T57",
+  "T58",
+  "T61",
+  "T63",
+  "T64",
+  "T65",
+  "T66",
+  "T67"
+ ],
+ "turbine_diagonal_m": 3191.5,
+ "bbox_wgs84": {
+  "west": -80.4981,
+  "east": -80.4663,
+  "south": 38.08229,
+  "north": 38.11699
+ },
+ "rule": "median bisection until diagonal <= 4000 m",
+ "parent_registration_sha256": "0e78582c8d2ffd6dc07d55d3433887594e4918f26fdb6213431de73d08fe8f8d",
+ "parent_turbines_sha256": "67db992c25e1fbd63df359862267e8429d4e1f5f10ee703dd861a40026c21793"
+}

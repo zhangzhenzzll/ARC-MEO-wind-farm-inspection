@@ -1,0 +1,11 @@
+library,event,run,seed,feasible,objective,energy_kJ,makespan_min,max_battery_util,energy_violation_J,time_violation_s,uplink_violations,support_components,upload_overrun_s,runtime_s
+orig,Combined Disturbance,1,930001,0,114.284,9617.9,27.61,1.026,57740.4,0.0,0,1,0.0,5.9
+orig,Combined Disturbance,2,930002,0,142.6975,8866.3,28.05,1.05,99652.5,0.0,0,1,0.0,4.39
+orig,Combined Disturbance,3,930003,0,103.2998,8580.1,27.76,1.03,43426.6,0.0,0,1,0.0,4.88
+orig,Combined Disturbance,4,930004,0,104.3621,8817.2,27.77,1.031,44561.5,0.0,0,1,0.0,5.36
+orig,Combined Disturbance,5,930005,0,105.0978,8800.0,27.82,1.032,45642.7,0.0,0,1,0.0,5.16
+orig,Combined Disturbance,6,930006,1,72.8981,8404.4,25.9,0.959,0.0,0.0,0,1,0.0,5.12
+orig,Combined Disturbance,7,930007,0,139.8706,9017.1,28.46,1.066,95450.0,0.0,0,1,0.0,4.79
+orig,Combined Disturbance,8,930008,0,140.2343,9018.5,28.47,1.067,95971.2,0.0,0,1,0.0,5.84
+orig,Combined Disturbance,9,930009,0,115.3859,9396.5,27.8,1.041,59606.2,0.0,0,1,0.0,5.03
+orig,Combined Disturbance,10,930010,0,125.9883,8757.8,28.12,1.053,75858.3,0.0,0,1,0.0,5.27

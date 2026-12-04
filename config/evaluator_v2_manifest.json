@@ -1,0 +1,16 @@
+{
+ "frozen_utc": "2026-11-02T13:34:57Z",
+ "evaluator_version": "v2",
+ "sha256": {
+  "python/windfarm_model.py": "d59ea809c53fcf039a4c1c29cb5a280dd49b864e124d60f5b094059947e1b64f",
+  "python/scaled_instances.py": "ce51981a4b3b2d615c04b119c5071c8ff652ccc83b9600f42ca28574784d6676",
+  "python/inspection_geometry.py": "878da13bc1447aecd8aba25c37bf01f38271fafe8f8efdb123438a521e4e5bbc",
+  "python/communication_model.py": "a8c4d7ce37c66fddbd6cacd13378e026d2c003d8f8579d957e1ed63f3ef01f7b",
+  "python/run_exact_small_validation.py": "81a1ea64d66e147f174b9ef24190637db25c306389f41fcbc60a30c9096f266c",
+  "python/arc_meo_v4.py": "437cd9816477bfa2be36cec00252cf6c922a8766380a2b18983b964288db6363",
+  "python/discrete_meo.py": "f18640309283bbe7c90f4ecceaebf452e1610f065062de0dfefee9fcff136284",
+  "python/site_instances.py": "79bd33192b1248f070f08ebc283224e13ebafb60a9ecc5f70c604d4d9d0c8969",
+  "python/site_tool.py": "0e18b94d6dcbe77b93e199f3a3683387b7f562cd6d7863f949857078fec6303d"
+ },
+ "note": "site_instances.py and site_tool.py added after the 13:34 UTC freeze; no previously frozen file changed."
+}

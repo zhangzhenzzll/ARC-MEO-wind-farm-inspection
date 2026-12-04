@@ -1,0 +1,62 @@
+stage,site,zone,views,task_count,uav_count_K,layout_variant,run,seed,method,eval_call,time_s,best_objective,best_feasible,final
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,1,0.0178,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,2,0.0186,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,143,0.3859,18.025981098299663,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,547,0.8176,18.01259895559837,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,640,0.9967,18.0119786080675,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,840,1.3653,18.01193085489273,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5,3200,5.6122,18.01193085489273,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,1,0.0167,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,2,0.018,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,143,0.3259,18.025981098299663,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,521,0.738,18.012551206988245,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,605,0.9087,18.012124140860646,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,685,1.0609,18.01193085489273,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current,3200,5.6269,18.01193085489273,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),1,0.0204,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),2,0.021,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),31,0.0475,18.029484475058776,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),54,0.119,18.014630710587845,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),57,0.1305,18.012456124415714,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),58,0.1325,18.012317497516943,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),59,0.1348,18.01193085489273,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal FE),3200,8.1661,18.01193085489273,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),1,0.0141,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),2,0.0153,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),31,0.0349,18.029484475058776,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),54,0.0831,18.014630710587845,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),57,0.0932,18.012456124415714,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),58,0.0952,18.012317497516943,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),59,0.098,18.01193085489273,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Standard ALNS (equal time),2186,5.6154,18.01193085489273,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ANS (native operators),1,0.0075,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ANS (native operators),3200,3.3053,18.034612863693432,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Grounded Memetic GA-VND,1,0.0118,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Grounded Memetic GA-VND,2,0.0126,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Grounded Memetic GA-VND,133,0.1922,18.031896191668,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Grounded Memetic GA-VND,153,0.2235,18.023266889493684,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Grounded Memetic GA-VND,782,0.8947,18.01462901241235,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Grounded Memetic GA-VND,3200,4.0947,18.01462901241235,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,1,0.0085,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,230,0.2564,18.033989853037642,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,325,0.3382,18.031896191668,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,813,0.9008,18.023266889493684,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,1368,1.6992,18.01462901241235,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,1457,1.797,18.01462901241235,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,Memetic GA-VND,3200,4.2498,18.01462901241235,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,1,0.0075,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,284,0.3968,18.033989853037642,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,373,0.519,18.031896191668,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,1143,1.6036,18.031896191668,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,1149,1.6096,18.023266889493684,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,1370,1.9009,18.02129050251328,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,1401,1.9433,18.01462901241235,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,DGA,3200,4.2873,18.01462901241235,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5 @10%,1,0.0158,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5 @10%,2,0.0164,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5 @10%,143,0.3599,18.025981098299663,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,ARC-MEO v5 @10%,320,0.5586,18.025981098299663,1,1
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current @10%,1,0.0167,18.077941486800878,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current @10%,2,0.0181,18.034612863693432,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current @10%,143,0.3719,18.025981098299663,1,
+S2,bingham,bingham__z4,8,32,2,0,1,870801,v5 without current @10%,320,0.6393,18.025981098299663,1,1

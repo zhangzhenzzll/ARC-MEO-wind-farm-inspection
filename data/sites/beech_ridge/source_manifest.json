@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-03T03:20:02Z",
+  "site": "Beech Ridge, WV, USA",
+  "role": "new held-out site for the revision; selected and hashed before any optimisation run",
+  "bbox_wgs84": {
+    "west": -80.59119,
+    "south": 38.04489,
+    "east": -80.4663,
+    "north": 38.11699
+  },
+  "turbines": {
+    "source": "USWTDB",
+    "url": "https://energy.usgs.gov/api/uswtdb/v1/turbines?p_name=eq.Beech+Ridge&t_state=eq.WV",
+    "count": 67,
+    "license": "USGS/DOE public data"
+  },
+  "dem": {
+    "source": "USGS 3DEP Elevation ImageServer",
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-80.59119000%2C38.04489000%2C-80.46630000%2C38.11699000&bboxSR=4326&imageSR=4326&size=439%2C320&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "shape": [
+      320,
+      439
+    ],
+    "resolution_target_m": 25.0,
+    "units": "metres above sea level",
+    "license": "USGS public domain"
+  },
+  "roads": {
+    "source": "OpenStreetMap",
+    "url": "https://overpass-api.de/api/interpreter (query: [out:xml][timeout:180];way[\"highway\"](38.04489,-80.59119,38.11699,-80.4663);(._;>;);out body;)",
+    "way_count": 128,
+    "license": "Open Database License (ODbL)",
+    "attribution": "(c) OpenStreetMap contributors"
+  },
+  "truth_boundary": [
+    "Every turbine anchor is a real USWTDB record.",
+    "Inspection viewpoints are deterministic simulation tasks (evaluator v2).",
+    "Candidate support sites are derived from OSM vertices and DEM slope."
+  ]
+}

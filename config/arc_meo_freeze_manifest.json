@@ -1,0 +1,19 @@
+{
+  "freeze_date": "2026-08-26",
+  "algorithm": "ARC-MEO",
+  "version": "3.0.1-frozen-baseline-fairness",
+  "discrete_meo_sha256": "f18640309283bbe7c90f4ecceaebf452e1610f065062de0dfefee9fcff136284",
+  "change_note": "ARC-MEO mechanisms and parameters are unchanged. The ALNS baseline now updates its global incumbent immediately after every charged multi-start restart evaluation, ensuring fair accounting and exact convergence-endpoint consistency.",
+  "development_site": "Bear Creek, Pennsylvania",
+  "cross_site_evaluation_site": "Locust Ridge, Pennsylvania",
+  "claim_boundary": "Use 'independent external validation' only if the authors can document that Locust Ridge was not inspected during policy or parameter selection; otherwise report it as cross-site evaluation.",
+  "population_size": 30,
+  "objective_evaluation_budget": "100 * number_of_tasks",
+  "vnd_total_budget_fraction": 0.09,
+  "profile_rule": {
+    "N_le_48": "compact feasibility-ranked thermal admittance-current profile",
+    "N_gt_48": "resource-aware dual-channel admittance profile with operator credit and diversity-tier selection",
+    "bottleneck_rewire": false
+  },
+  "frozen_claim": "No ARC-MEO source or parameter change is permitted during an author-run comparison. Any future algorithm change requires a new version, new hash, and a complete rerun of every affected method."
+}

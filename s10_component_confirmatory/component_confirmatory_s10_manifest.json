@@ -1,0 +1,13 @@
+{
+ "registered_utc": "2026-11-25T08:14:38Z",
+ "sha256": {
+  "python/run_component_confirmatory_v3.py": "8dcfc163ef7ea56c7e6780b4668b8a886233bf2a1a165679cbe017a8e6110e59",
+  "python/analyze_component_confirmatory_v3.py": "29e4c1c7a0d2bd136f944b976dfb5b24bd33311bc03e821f7bf0076076c93f7a",
+  "protocol/COMPONENT_CONFIRMATORY_S10_PROTOCOL.md": "cd1d78ac1077e5b25f8a918dc3ae9ff592d547261be552ec03b0e2fbc9d61d3e",
+  "python/arc_meo_v5_ablation.py": "e6cf3c58b298b57acfa68f0d2c24a8e4eb91a80c37e513c692fd9fb37cd25047"
+ },
+ "soft_sha256_at_registration": {
+  "python/revision_methods.py": "2f19cf8a2f95c22d1dfc2d934ccfba12ec98acdc4046e225af7b3713823ec155",
+  "python/site_zones.py": "e9e014480e43991e8beeea9e32bb6b2cd21e2c93e8864f873cd789891200d4b8"
+ }
+}

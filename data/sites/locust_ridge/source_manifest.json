@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-07-28T04:47:10Z",
+  "site": "Locust Ridge, Pennsylvania, USA",
+  "role": "external validation site; not used to select ARC-MEO v3",
+  "bbox_wgs84": {
+    "west": -76.329055,
+    "south": 40.806527,
+    "east": -76.274598,
+    "north": 40.826411
+  },
+  "turbines": {
+    "source": "USWTDB-compatible ArcGIS Feature Service",
+    "url": "https://services1.arcgis.com/CD5mKowwN6nIaqd8/arcgis/rest/services/project_renewable_us_wind_turbines_2026/FeatureServer/0/query?where=p_name%3D%27Locust+Ridge%27&outFields=case_id%2Cp_name%2Cp_year%2Cp_tnum%2Cp_cap%2Ct_manu%2Ct_model%2Ct_cap%2Ct_hh%2Ct_rd%2Ct_ttlh%2Ct_conf_loc%2Cxlong%2Cylat&returnGeometry=false&f=pjson",
+    "count": 13,
+    "license": "USGS/DOE public data; verify provider metadata"
+  },
+  "dem": {
+    "source": "USGS 3DEP Elevation ImageServer",
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-76.32905500%2C40.80652700%2C-76.27459800%2C40.82641100&bboxSR=4326&imageSR=4326&size=153%2C90&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "shape": [
+      90,
+      153
+    ],
+    "resolution_target_m": 30.0,
+    "units": "metres above sea level",
+    "license": "USGS public domain"
+  },
+  "roads": {
+    "source": "OpenStreetMap API",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-76.32905500%2C40.80652700%2C-76.27459800%2C40.82641100",
+    "way_count": 19,
+    "license": "Open Database License (ODbL)",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "truth_boundary": [
+    "Every turbine anchor in this directory is a real USWTDB record.",
+    "Expanded inspection viewpoints are deterministic simulation tasks.",
+    "Candidate support sites are derived from OSM vertices and DEM slope."
+  ]
+}

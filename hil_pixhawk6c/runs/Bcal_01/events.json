@@ -1,0 +1,507 @@
+{
+ "scenario": "Bcal",
+ "run": 1,
+ "replanning": true,
+ "t_mission_s": 1367.0675151348114,
+ "E_twin_J": 1175360.1027715362,
+ "E_twin_raw_J": 1273061.619182647,
+ "E_cap_J": 1224000.0,
+ "energy_util": 0.9602615218721701,
+ "tasks_inspected": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "n_tasks": 13,
+ "landed_support": 6,
+ "replans": 2,
+ "planned": {
+  "planner_energy_J": 1086898.1773580837,
+  "planner_time_s": 1239.9047972697492,
+  "twin_energy_J": 1066173.8716500076,
+  "twin_time_s": 1174.2335870379773,
+  "twin_energy_unsimplified_J": 1066376.7439352567,
+  "twin_exec_energy_J": 1186774.6891599204,
+  "twin_exec_time_s": 1317.277619609476,
+  "note": "planner = evaluator-v3 cost matrices (local moves at 144 J/m); twin = power law on the exported (simplified) geometry; twin_exec = same law with the autopilot vertical speed limits; climbs/descents of the SIH altitude offset are not included"
+ },
+ "arrived": {
+  "0": 360.63375782966614,
+  "1": 402.00888299942017,
+  "2": 617.2439143657684,
+  "3": 653.0444967746735,
+  "4": 703.4429700374603,
+  "5": 741.6460158824921,
+  "6": 782.2640278339386,
+  "7": 816.2807097434998
+ },
+ "departed": {
+  "0": 396.2536897659302,
+  "1": 433.63727617263794,
+  "2": 648.6422636508942,
+  "3": 683.0453405380249,
+  "4": 737.0860903263092,
+  "5": 771.8387441635132,
+  "6": 811.8491034507751,
+  "7": 846.8506228923798
+ },
+ "alt_offset_m": 89.20240479679279,
+ "kappa_final": 1.3267876807893184,
+ "legs": [
+  [
+   315.61725902557373,
+   239.4017850837995
+  ],
+  [
+   5.75519323348999,
+   4.350135177486625
+  ],
+  [
+   183.6066381931305,
+   139.89225409662362
+  ],
+  [
+   4.402233123779297,
+   2.160407717688372
+  ],
+  [
+   20.397629499435425,
+   17.22514007141668
+  ],
+  [
+   4.559925556182861,
+   3.2403866534478993
+  ],
+  [
+   10.425283670425415,
+   5.46338743245668
+  ],
+  [
+   4.431606292724609,
+   2.195406293534726
+  ]
+ ],
+ "events": [
+  {
+   "t": 4.097424745559692,
+   "event": "vehicle on the home support (0.7 m)",
+   "kind": "home_ok",
+   "dist": 0.6551496531077158
+  },
+  {
+   "t": 12.053556680679321,
+   "event": "mission uploaded",
+   "n_items": 93
+  },
+  {
+   "t": 12.264898538589478,
+   "event": "mission started",
+   "t_wall": 1795590184.1833012
+  },
+  {
+   "t": 57.281397342681885,
+   "event": "takeoff point reached",
+   "kind": "takeoff_done"
+  },
+  {
+   "t": 372.8986563682556,
+   "event": "leg done: executed 316 s vs twin 239 s; kappa = 1.318",
+   "kind": "kappa",
+   "kappa": 1.3183580018632526,
+   "leg_exec": 315.61725902557373,
+   "leg_twin": 239.4017850837995
+  },
+  {
+   "t": 372.8986563682556,
+   "event": "arrived view task 0",
+   "task": 0,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 373.5054175853729,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1451160.2384288143,
+   "pred_T": 1609.5201936698766,
+   "E_cap": 1440000.0,
+   "kappa": 1.3183580018632526
+  },
+  {
+   "t": 378.99141550064087,
+   "event": "replanned and resumed",
+   "kind": "replan",
+   "keep": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "support": 6,
+   "pred_E_new": 1182766.6793950438,
+   "pred_T_new": 1301.5197088677812,
+   "feasible": true,
+   "dropped": [
+    10,
+    11,
+    12
+   ],
+   "latency_decision_s": 0.03475189208984375,
+   "latency_upload_s": 4.3408308029174805,
+   "latency_total_s": 5.485997915267944,
+   "n_options": 65
+  },
+  {
+   "t": 378.99141550064087,
+   "event": "arrived view task 0",
+   "task": 0,
+   "kind": "arrive",
+   "replans": 1
+  },
+  {
+   "t": 408.51858830451965,
+   "event": "departed view task 0",
+   "task": 0,
+   "kind": "depart"
+  },
+  {
+   "t": 414.27378153800964,
+   "event": "leg done: executed 6 s vs twin 4 s; kappa = 1.318",
+   "kind": "kappa",
+   "kappa": 1.3184406995217657,
+   "leg_exec": 5.75519323348999,
+   "leg_twin": 4.350135177486625
+  },
+  {
+   "t": 414.27430152893066,
+   "event": "arrived view task 1",
+   "task": 1,
+   "kind": "arrive",
+   "replans": 1
+  },
+  {
+   "t": 445.9021747112274,
+   "event": "departed view task 1",
+   "task": 1,
+   "kind": "depart"
+  },
+  {
+   "t": 629.5088129043579,
+   "event": "leg done: executed 184 s vs twin 140 s; kappa = 1.316",
+   "kind": "kappa",
+   "kappa": 1.3162694084886288,
+   "leg_exec": 183.6066381931305,
+   "leg_twin": 139.89225409662362
+  },
+  {
+   "t": 629.5088129043579,
+   "event": "arrived view task 2",
+   "task": 2,
+   "kind": "arrive",
+   "replans": 1
+  },
+  {
+   "t": 660.9071621894836,
+   "event": "departed view task 2",
+   "task": 2,
+   "kind": "depart"
+  },
+  {
+   "t": 665.3093953132629,
+   "event": "leg done: executed 4 s vs twin 2 s; kappa = 1.320",
+   "kind": "kappa",
+   "kappa": 1.3203091597190015,
+   "leg_exec": 4.402233123779297,
+   "leg_twin": 2.160407717688372
+  },
+  {
+   "t": 665.3093953132629,
+   "event": "arrived view task 3",
+   "task": 3,
+   "kind": "arrive",
+   "replans": 1
+  },
+  {
+   "t": 695.3102390766144,
+   "event": "departed view task 3",
+   "task": 3,
+   "kind": "depart"
+  },
+  {
+   "t": 715.7078685760498,
+   "event": "leg done: executed 20 s vs twin 17 s; kappa = 1.314",
+   "kind": "kappa",
+   "kappa": 1.3144910262527965,
+   "leg_exec": 20.397629499435425,
+   "leg_twin": 17.22514007141668
+  },
+  {
+   "t": 715.7078685760498,
+   "event": "arrived view task 4",
+   "task": 4,
+   "kind": "arrive",
+   "replans": 1
+  },
+  {
+   "t": 717.7086415290833,
+   "event": "battery-health event (BMS): usable energy reduced",
+   "kind": "event",
+   "E_cap": 1224000.0
+  },
+  {
+   "t": 718.3089385032654,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1187862.6368297979,
+   "pred_T": 1306.9272497818167,
+   "E_cap": 1224000.0,
+   "kappa": 1.3144910262527965
+  },
+  {
+   "t": 721.9025468826294,
+   "event": "replanned and resumed",
+   "kind": "replan",
+   "keep": [
+    5,
+    6,
+    7
+   ],
+   "support": 6,
+   "pred_E_new": 1145443.3753476064,
+   "pred_T_new": 1240.6171358796155,
+   "feasible": true,
+   "dropped": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "latency_decision_s": 0.010055780410766602,
+   "latency_upload_s": 2.7917168140411377,
+   "latency_total_s": 3.5936083793640137,
+   "n_options": 30
+  },
+  {
+   "t": 721.9035470485687,
+   "event": "arrived view task 4",
+   "task": 4,
+   "kind": "arrive",
+   "replans": 2
+  },
+  {
+   "t": 749.3509888648987,
+   "event": "departed view task 4",
+   "task": 4,
+   "kind": "depart"
+  },
+  {
+   "t": 753.9109144210815,
+   "event": "leg done: executed 5 s vs twin 3 s; kappa = 1.315",
+   "kind": "kappa",
+   "kappa": 1.3152305991923943,
+   "leg_exec": 4.559925556182861,
+   "leg_twin": 3.2403866534478993
+  },
+  {
+   "t": 753.9109144210815,
+   "event": "arrived view task 5",
+   "task": 5,
+   "kind": "arrive",
+   "replans": 2
+  },
+  {
+   "t": 784.1036427021027,
+   "event": "departed view task 5",
+   "task": 5,
+   "kind": "depart"
+  },
+  {
+   "t": 794.5289263725281,
+   "event": "leg done: executed 10 s vs twin 5 s; kappa = 1.323",
+   "kind": "kappa",
+   "kappa": 1.323098963980919,
+   "leg_exec": 10.425283670425415,
+   "leg_twin": 5.46338743245668
+  },
+  {
+   "t": 794.5289263725281,
+   "event": "arrived view task 6",
+   "task": 6,
+   "kind": "arrive",
+   "replans": 2
+  },
+  {
+   "t": 824.1140019893646,
+   "event": "departed view task 6",
+   "task": 6,
+   "kind": "depart"
+  },
+  {
+   "t": 828.5456082820892,
+   "event": "leg done: executed 4 s vs twin 2 s; kappa = 1.327",
+   "kind": "kappa",
+   "kappa": 1.3267876807893184,
+   "leg_exec": 4.431606292724609,
+   "leg_twin": 2.195406293534726
+  },
+  {
+   "t": 828.5461297035217,
+   "event": "arrived view task 7",
+   "task": 7,
+   "kind": "arrive",
+   "replans": 2
+  },
+  {
+   "t": 859.1155214309692,
+   "event": "departed view task 7",
+   "task": 7,
+   "kind": "depart"
+  },
+  {
+   "t": 1145.1324174404144,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1163487.5850511359,
+   "pred_T": 1252.4947384348,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1145.1333763599396,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1163487.5850511359,
+   "pred_T": 1252.4947384348
+  },
+  {
+   "t": 1165.5332050323486,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1167555.0713728378,
+   "pred_T": 1255.9502848843993,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1165.5332050323486,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1167555.0713728378,
+   "pred_T": 1255.9502848843993
+  },
+  {
+   "t": 1186.5406720638275,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1174051.032877533,
+   "pred_T": 1262.6702279213255,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1186.5419483184814,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1174051.032877533,
+   "pred_T": 1262.6702279213255
+  },
+  {
+   "t": 1207.5410342216492,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1181242.2311033315,
+   "pred_T": 1270.3510719753176,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1207.542031288147,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1181242.2311033315,
+   "pred_T": 1270.3510719753176
+  },
+  {
+   "t": 1227.921885251999,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1187385.405390047,
+   "pred_T": 1276.2920928647204,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1227.922837972641,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1187385.405390047,
+   "pred_T": 1276.2920928647204
+  },
+  {
+   "t": 1248.1603167057037,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1188326.4111990659,
+   "pred_T": 1276.6633594706143,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1248.1618819236755,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1188326.4111990659,
+   "pred_T": 1276.6633594706143
+  },
+  {
+   "t": 1268.7434890270233,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1189026.097060598,
+   "pred_T": 1276.674219569772,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1268.744572877884,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1189026.097060598,
+   "pred_T": 1276.674219569772
+  },
+  {
+   "t": 1289.3270497322083,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1190301.1994823716,
+   "pred_T": 1277.2088270570807,
+   "E_cap": 1224000.0,
+   "kappa": 1.3267876807893184
+  },
+  {
+   "t": 1289.3275666236877,
+   "event": "trigger on the final leg: no task left to drop, continuing to the support",
+   "kind": "trigger_final_leg",
+   "pred_E": 1190301.1994823716,
+   "pred_T": 1277.2088270570807
+  },
+  {
+   "t": 1304.931395292282,
+   "event": "final descent",
+   "kind": "landing",
+   "E_used": 1175360.1027715362,
+   "t_land_planned": 0.03728604229591162
+  }
+ ]
+}

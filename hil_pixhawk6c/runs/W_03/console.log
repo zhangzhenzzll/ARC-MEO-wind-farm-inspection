@@ -1,0 +1,75 @@
+[    0.00] connecting serial://COM7:57600
+[    0.32] connected
+[    0.44] param SIH_WIND_N = -9.184850993605148e-16
+[    0.61] param SIH_WIND_E = -5.0
+[    0.78] param MPC_Z_V_AUTO_UP = 3.0
+[    0.97] param MPC_Z_V_AUTO_DN = 2.0
+[    1.52] waiting for global position / home
+[    4.12] vehicle on the home support (0.6 m)
+[   12.23] mission uploaded
+[   12.36] armed
+[   12.44] mission started
+[   57.43] takeoff point reached
+[  392.44] leg done: executed 335 s vs twin 239 s; kappa = 1.399
+[  392.44] arrived view task 0
+[  393.42] trigger
+[  397.61] replanned and resumed
+[  397.61] arrived view task 0
+[  426.81] departed view task 0
+[  432.61] leg done: executed 6 s vs twin 4 s; kappa = 1.398
+[  432.61] arrived view task 1
+[  464.41] departed view task 1
+[  636.04] leg done: executed 172 s vs twin 140 s; kappa = 1.335
+[  636.04] arrived view task 2
+[  667.23] departed view task 2
+[  671.61] leg done: executed 4 s vs twin 2 s; kappa = 1.339
+[  671.61] arrived view task 3
+[  702.03] departed view task 3
+[  722.06] leg done: executed 20 s vs twin 17 s; kappa = 1.332
+[  722.06] arrived view task 4
+[  724.41] wind event injected in SIH
+[  734.25] twin wind updated (SCADA)
+[  734.25] trigger
+[  737.47] replanned and resumed
+[  737.47] arrived view task 4
+[  755.41] departed view task 4
+[  760.04] leg done: executed 5 s vs twin 3 s; kappa = 1.332
+[  760.04] arrived view task 5
+[  790.22] departed view task 5
+[  800.83] leg done: executed 11 s vs twin 5 s; kappa = 1.340
+[  800.83] arrived view task 6
+[  830.46] departed view task 6
+[  993.45] trigger
+[  993.45] trigger on the final leg: no task left to drop, continuing to the support
+[ 1013.63] trigger
+[ 1013.63] trigger on the final leg: no task left to drop, continuing to the support
+[ 1034.05] trigger
+[ 1034.05] trigger on the final leg: no task left to drop, continuing to the support
+[ 1054.63] trigger
+[ 1054.63] trigger on the final leg: no task left to drop, continuing to the support
+[ 1074.83] trigger
+[ 1074.83] trigger on the final leg: no task left to drop, continuing to the support
+[ 1095.21] trigger
+[ 1095.21] trigger on the final leg: no task left to drop, continuing to the support
+[ 1116.04] trigger
+[ 1116.04] trigger on the final leg: no task left to drop, continuing to the support
+[ 1136.48] trigger
+[ 1136.48] trigger on the final leg: no task left to drop, continuing to the support
+[ 1157.26] trigger
+[ 1157.27] trigger on the final leg: no task left to drop, continuing to the support
+[ 1178.11] trigger
+[ 1178.11] trigger on the final leg: no task left to drop, continuing to the support
+[ 1198.86] trigger
+[ 1198.86] trigger on the final leg: no task left to drop, continuing to the support
+[ 1219.77] trigger
+[ 1219.77] trigger on the final leg: no task left to drop, continuing to the support
+[ 1240.65] trigger
+[ 1240.65] trigger on the final leg: no task left to drop, continuing to the support
+[ 1260.85] trigger
+[ 1260.85] trigger on the final leg: no task left to drop, continuing to the support
+[ 1280.87] trigger
+[ 1280.87] trigger on the final leg: no task left to drop, continuing to the support
+[ 1298.85] final descent
+[ 1373.35] done: 7/13 tasks, twin energy 1425 kJ (99.0 % of usable), 1361 s
+[ 1373.54] downloading ULog 2026-11-25T07:57:16Z (76.1 MB)
+[ 1541.62] ULog saved

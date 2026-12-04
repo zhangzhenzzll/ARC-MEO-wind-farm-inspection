@@ -1,0 +1,437 @@
+{
+ "scenario": "W",
+ "run": 2,
+ "replanning": true,
+ "t_mission_s": 1769.3617403507233,
+ "E_twin_J": 15105.882653355364,
+ "E_twin_raw_J": 1935781.2979118035,
+ "E_cap_J": 1440000.0,
+ "energy_util": 0.010490196287052335,
+ "tasks_inspected": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "n_tasks": 13,
+ "landed_support": 6,
+ "replans": 0,
+ "planned": {
+  "planner_energy_J": 1086898.1773580837,
+  "planner_time_s": 1239.9047972697492,
+  "twin_energy_J": 1066173.8716500076,
+  "twin_time_s": 1174.2335870379773,
+  "twin_energy_unsimplified_J": 1066376.7439352567,
+  "twin_exec_energy_J": 1186774.6891599204,
+  "twin_exec_time_s": 1317.277619609476,
+  "note": "planner = evaluator-v3 cost matrices (local moves at 144 J/m); twin = power law on the exported (simplified) geometry; twin_exec = same law with the autopilot vertical speed limits; climbs/descents of the SIH altitude offset are not included"
+ },
+ "arrived": {
+  "0": 366.87944746017456,
+  "1": 403.52364015579224,
+  "2": 623.9555940628052,
+  "3": 658.2260863780975,
+  "4": 709.0836701393127,
+  "5": 745.1339302062988,
+  "6": 785.7466902732849,
+  "7": 819.5994443893433,
+  "8": 873.411069393158,
+  "9": 908.5548305511475,
+  "10": 1072.1900548934937,
+  "11": 1123.14208984375,
+  "12": 1158.941794872284
+ },
+ "departed": {
+  "0": 397.8305003643036,
+  "1": 434.9818742275238,
+  "2": 653.9252293109894,
+  "3": 688.5434889793396,
+  "4": 740.5294518470764,
+  "5": 775.2762384414673,
+  "6": 815.3484194278717,
+  "7": 850.1355564594269,
+  "8": 904.1454906463623,
+  "9": 938.7456784248352,
+  "10": 1102.3390295505524,
+  "11": 1154.355276107788,
+  "12": 1189.1497280597687
+ },
+ "alt_offset_m": 89.20240479679279,
+ "kappa_final": 1.3605242867940563,
+ "legs": [
+  [
+   5.6931397914886475,
+   4.343467086666313
+  ],
+  [
+   188.97371983528137,
+   139.8845890982512
+  ],
+  [
+   4.300857067108154,
+   2.176739708248268
+  ],
+  [
+   20.540181159973145,
+   17.20714232971746
+  ],
+  [
+   4.604478359222412,
+   3.268386531377587
+  ],
+  [
+   10.470451831817627,
+   5.446188355756597
+  ],
+  [
+   4.251024961471558,
+   2.182405805253476
+  ],
+  [
+   23.27551293373108,
+   17.19663665344793
+  ],
+  [
+   4.409339904785156,
+   3.247390437627587
+  ],
+  [
+   133.44437646865845,
+   97.2194499040264
+  ],
+  [
+   20.803060293197632,
+   17.20506967231889
+  ],
+  [
+   4.58651876449585,
+   3.2613204352583125
+  ]
+ ],
+ "events": [
+  {
+   "t": 3.863813638687134,
+   "event": "vehicle is 1921 m from the home support: resetting the SIH position",
+   "kind": "sih_reset",
+   "dist": 1921.424642292704
+  },
+  {
+   "t": 25.850047826766968,
+   "event": "vehicle is 118 m from the home support: resetting the SIH position",
+   "kind": "sih_reset",
+   "dist": 117.99463967412443
+  },
+  {
+   "t": 55.37371516227722,
+   "event": "mission uploaded",
+   "n_items": 93
+  },
+  {
+   "t": 55.55373024940491,
+   "event": "mission started",
+   "t_wall": 1795583097.3438563
+  },
+  {
+   "t": 422.43317770957947,
+   "event": "arrived view task 0",
+   "task": 0,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 453.3842306137085,
+   "event": "departed view task 0",
+   "task": 0,
+   "kind": "depart"
+  },
+  {
+   "t": 459.07737040519714,
+   "event": "leg done: executed 6 s vs twin 4 s; kappa = 1.000",
+   "kind": "kappa",
+   "kappa": 1.0,
+   "leg_exec": 5.6931397914886475,
+   "leg_twin": 4.343467086666313
+  },
+  {
+   "t": 459.07737040519714,
+   "event": "arrived view task 1",
+   "task": 1,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 490.5356044769287,
+   "event": "departed view task 1",
+   "task": 1,
+   "kind": "depart"
+  },
+  {
+   "t": 679.5093243122101,
+   "event": "leg done: executed 189 s vs twin 140 s; kappa = 1.350",
+   "kind": "kappa",
+   "kappa": 1.3497156155053767,
+   "leg_exec": 188.97371983528137,
+   "leg_twin": 139.8845890982512
+  },
+  {
+   "t": 679.5093243122101,
+   "event": "arrived view task 2",
+   "task": 2,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 709.4789595603943,
+   "event": "departed view task 2",
+   "task": 2,
+   "kind": "depart"
+  },
+  {
+   "t": 713.7798166275024,
+   "event": "leg done: executed 4 s vs twin 2 s; kappa = 1.359",
+   "kind": "kappa",
+   "kappa": 1.3590245830407666,
+   "leg_exec": 4.300857067108154,
+   "leg_twin": 2.176739708248268
+  },
+  {
+   "t": 713.7798166275024,
+   "event": "arrived view task 3",
+   "task": 3,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 744.0972192287445,
+   "event": "departed view task 3",
+   "task": 3,
+   "kind": "depart"
+  },
+  {
+   "t": 764.6374003887177,
+   "event": "leg done: executed 21 s vs twin 17 s; kappa = 1.342",
+   "kind": "kappa",
+   "kappa": 1.3416374149594317,
+   "leg_exec": 20.540181159973145,
+   "leg_twin": 17.20714232971746
+  },
+  {
+   "t": 764.6374003887177,
+   "event": "arrived view task 4",
+   "task": 4,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 766.8757927417755,
+   "event": "wind event injected in SIH",
+   "kind": "event",
+   "speed": 12.0,
+   "from_deg": 240.0
+  },
+  {
+   "t": 776.820574760437,
+   "event": "twin wind updated (SCADA)",
+   "kind": "wind_update",
+   "wind": [
+    10.392304845413264,
+    6.000000000000002
+   ]
+  },
+  {
+   "t": 796.0831820964813,
+   "event": "departed view task 4",
+   "task": 4,
+   "kind": "depart"
+  },
+  {
+   "t": 800.6876604557037,
+   "event": "leg done: executed 5 s vs twin 3 s; kappa = 1.343",
+   "kind": "kappa",
+   "kappa": 1.3429526610946485,
+   "leg_exec": 4.604478359222412,
+   "leg_twin": 3.268386531377587
+  },
+  {
+   "t": 800.6876604557037,
+   "event": "arrived view task 5",
+   "task": 5,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 830.8299686908722,
+   "event": "departed view task 5",
+   "task": 5,
+   "kind": "depart"
+  },
+  {
+   "t": 841.3004205226898,
+   "event": "leg done: executed 10 s vs twin 5 s; kappa = 1.361",
+   "kind": "kappa",
+   "kappa": 1.3612695099048862,
+   "leg_exec": 10.470451831817627,
+   "leg_twin": 5.446188355756597
+  },
+  {
+   "t": 841.3004205226898,
+   "event": "arrived view task 6",
+   "task": 6,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 870.9021496772766,
+   "event": "departed view task 6",
+   "task": 6,
+   "kind": "depart"
+  },
+  {
+   "t": 875.1531746387482,
+   "event": "leg done: executed 4 s vs twin 2 s; kappa = 1.369",
+   "kind": "kappa",
+   "kappa": 1.3686054242438095,
+   "leg_exec": 4.251024961471558,
+   "leg_twin": 2.182405805253476
+  },
+  {
+   "t": 875.1531746387482,
+   "event": "arrived view task 7",
+   "task": 7,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 905.6892867088318,
+   "event": "departed view task 7",
+   "task": 7,
+   "kind": "depart"
+  },
+  {
+   "t": 928.9647996425629,
+   "event": "leg done: executed 23 s vs twin 17 s; kappa = 1.367",
+   "kind": "kappa",
+   "kappa": 1.3672497135647077,
+   "leg_exec": 23.27551293373108,
+   "leg_twin": 17.19663665344793
+  },
+  {
+   "t": 928.9653079509735,
+   "event": "arrived view task 8",
+   "task": 8,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 959.6992208957672,
+   "event": "departed view task 8",
+   "task": 8,
+   "kind": "depart"
+  },
+  {
+   "t": 964.1085608005524,
+   "event": "leg done: executed 4 s vs twin 3 s; kappa = 1.367",
+   "kind": "kappa",
+   "kappa": 1.367092476951864,
+   "leg_exec": 4.409339904785156,
+   "leg_twin": 3.247390437627587
+  },
+  {
+   "t": 964.1085608005524,
+   "event": "arrived view task 9",
+   "task": 9,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 994.2994086742401,
+   "event": "departed view task 9",
+   "task": 9,
+   "kind": "depart"
+  },
+  {
+   "t": 1127.7437851428986,
+   "event": "leg done: executed 133 s vs twin 97 s; kappa = 1.369",
+   "kind": "kappa",
+   "kappa": 1.3689283721253078,
+   "leg_exec": 133.44437646865845,
+   "leg_twin": 97.2194499040264
+  },
+  {
+   "t": 1127.7437851428986,
+   "event": "arrived view task 10",
+   "task": 10,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 1157.8927597999573,
+   "event": "departed view task 10",
+   "task": 10,
+   "kind": "depart"
+  },
+  {
+   "t": 1178.695820093155,
+   "event": "leg done: executed 21 s vs twin 17 s; kappa = 1.360",
+   "kind": "kappa",
+   "kappa": 1.3600413391914319,
+   "leg_exec": 20.803060293197632,
+   "leg_twin": 17.20506967231889
+  },
+  {
+   "t": 1178.6965472698212,
+   "event": "arrived view task 11",
+   "task": 11,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 1209.909006357193,
+   "event": "departed view task 11",
+   "task": 11,
+   "kind": "depart"
+  },
+  {
+   "t": 1214.4955251216888,
+   "event": "leg done: executed 5 s vs twin 3 s; kappa = 1.361",
+   "kind": "kappa",
+   "kappa": 1.3605242867940563,
+   "leg_exec": 4.58651876449585,
+   "leg_twin": 3.2613204352583125
+  },
+  {
+   "t": 1214.4955251216888,
+   "event": "arrived view task 12",
+   "task": 12,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 1244.7039771080017,
+   "event": "departed view task 12",
+   "task": 12,
+   "kind": "depart"
+  },
+  {
+   "t": 1748.5266828536987,
+   "event": "takeoff point reached",
+   "kind": "takeoff_done"
+  },
+  {
+   "t": 1750.1337139606476,
+   "event": "final descent",
+   "kind": "landing",
+   "E_used": 15105.882653355364,
+   "t_land_planned": 0.06357483806828935
+  }
+ ]
+}

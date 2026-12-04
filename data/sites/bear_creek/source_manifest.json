@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-07-27T08:49:54Z",
+  "site": "Bear Creek Wind, Pennsylvania, USA",
+  "bbox_wgs84": {
+    "west": -75.7732,
+    "south": 41.226792,
+    "east": -75.732232,
+    "north": 41.249694
+  },
+  "turbines": {
+    "source": "USWTDB-compatible ArcGIS Feature Service",
+    "url": "https://services1.arcgis.com/CD5mKowwN6nIaqd8/arcgis/rest/services/project_renewable_us_wind_turbines_2026/FeatureServer/0/query?where=p_name%3D%27Bear+Creek%27&outFields=case_id%2Cp_name%2Cp_year%2Cp_tnum%2Cp_cap%2Ct_manu%2Ct_model%2Ct_cap%2Ct_hh%2Ct_rd%2Ct_ttlh%2Ct_conf_loc%2Cxlong%2Cylat&returnGeometry=false&f=pjson",
+    "count": 12,
+    "license": "USGS/DOE public data; verify provider metadata"
+  },
+  "dem": {
+    "source": "USGS 3DEP Elevation ImageServer",
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-75.77320000%2C41.22679200%2C-75.73223200%2C41.24969400&bboxSR=4326&imageSR=4326&size=143%2C105&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "shape": [
+      105,
+      143
+    ],
+    "units": "metres above sea level",
+    "license": "USGS public domain"
+  },
+  "roads": {
+    "source": "OpenStreetMap API",
+    "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-75.77320000%2C41.22679200%2C-75.73223200%2C41.24969400",
+    "way_count": 18,
+    "license": "Open Database License (ODbL)",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "notes": [
+    "Turbine coordinates are public database records, not survey control points.",
+    "USWTDB states turbine positions are visually verified with a 10 m tolerance.",
+    "Candidate support sites are derived by this project from OSM road vertices and DEM slope."
+  ]
+}

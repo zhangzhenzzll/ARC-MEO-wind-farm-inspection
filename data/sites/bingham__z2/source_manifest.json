@@ -1,0 +1,25 @@
+{
+ "derived_from": "bingham",
+ "zone": 2,
+ "zones_in_site": 8,
+ "turbines": 7,
+ "turbine_ids": [
+  "T08",
+  "T09",
+  "T10",
+  "T11",
+  "T12",
+  "T13",
+  "T14"
+ ],
+ "turbine_diagonal_m": 3391.9,
+ "bbox_wgs84": {
+  "west": -69.78627,
+  "east": -69.73747,
+  "south": 45.06768,
+  "north": 45.09352
+ },
+ "rule": "median bisection until diagonal <= 4000 m",
+ "parent_registration_sha256": "0e78582c8d2ffd6dc07d55d3433887594e4918f26fdb6213431de73d08fe8f8d",
+ "parent_turbines_sha256": "5b98073e28f2c484dd8e5b6f0505a78e54307617c9b21e36b4dc01f175ec15e4"
+}

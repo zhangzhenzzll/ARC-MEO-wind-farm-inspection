@@ -1,0 +1,367 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 102100, 
+    "latestWkid" : 3857
+  }, 
+  "fields" : [
+    {
+      "name" : "case_id", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "case_id", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_name", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "p_name", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_year", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "p_year", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_tnum", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "p_tnum", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_cap", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "p_cap", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_manu", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "t_manu", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_model", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "t_model", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_cap", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "t_cap", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_hh", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "t_hh", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_rd", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "t_rd", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_ttlh", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "t_ttlh", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_conf_loc", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "t_conf_loc", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "xlong", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "xlong", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "ylat", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "ylat", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "case_id" : 3021706, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.290794, 
+        "ylat" : 40.816994
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3021709, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.300697, 
+        "ylat" : 40.814091
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3028198, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.283096, 
+        "ylat" : 40.819393
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3027830, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.314896, 
+        "ylat" : 40.812492
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3021707, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.2939, 
+        "ylat" : 40.816093
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3081346, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.280098, 
+        "ylat" : 40.820911
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3028199, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.287201, 
+        "ylat" : 40.818092
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3081136, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.307678, 
+        "ylat" : 40.812824
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3061436, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.323555, 
+        "ylat" : 40.812027
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3081229, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.311287, 
+        "ylat" : 40.812668
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3061435, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.319824, 
+        "ylat" : 40.812164
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3021708, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.297401, 
+        "ylat" : 40.815193
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3027834, 
+        "p_name" : "Locust Ridge", 
+        "p_year" : 2006, 
+        "p_tnum" : 13, 
+        "p_cap" : 26, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -76.303902, 
+        "ylat" : 40.813492
+      }
+    }
+  ]
+}

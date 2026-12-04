@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-03T03:24:23Z",
+  "site": "Bingham Wind, ME, USA",
+  "role": "new held-out site for the revision; selected and hashed before any optimisation run",
+  "bbox_wgs84": {
+    "west": -69.79729,
+    "south": 45.04753,
+    "east": -69.62341,
+    "north": 45.18486
+  },
+  "turbines": {
+    "source": "USWTDB",
+    "url": "https://energy.usgs.gov/api/uswtdb/v1/turbines?p_name=eq.Bingham+Wind&t_state=eq.ME",
+    "count": 56,
+    "license": "USGS/DOE public data"
+  },
+  "dem": {
+    "source": "USGS 3DEP Elevation ImageServer",
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-69.79729000%2C45.04753000%2C-69.62341000%2C45.18486000&bboxSR=4326&imageSR=4326&size=547%2C608&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "shape": [
+      608,
+      547
+    ],
+    "resolution_target_m": 25.0,
+    "units": "metres above sea level",
+    "license": "USGS public domain"
+  },
+  "roads": {
+    "source": "OpenStreetMap",
+    "url": "https://overpass-api.de/api/interpreter (query: [out:xml][timeout:180];way[\"highway\"](45.04753,-69.79729,45.18486,-69.62341);(._;>;);out body;)",
+    "way_count": 206,
+    "license": "Open Database License (ODbL)",
+    "attribution": "(c) OpenStreetMap contributors"
+  },
+  "truth_boundary": [
+    "Every turbine anchor is a real USWTDB record.",
+    "Inspection viewpoints are deterministic simulation tasks (evaluator v2).",
+    "Candidate support sites are derived from OSM vertices and DEM slope."
+  ]
+}

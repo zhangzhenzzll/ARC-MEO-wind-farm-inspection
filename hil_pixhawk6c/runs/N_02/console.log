@@ -1,0 +1,48 @@
+[    0.00] connecting serial://COM7:57600
+[    0.35] connected
+[    0.40] param SIH_WIND_N = -9.184850993605148e-16
+[    0.52] param SIH_WIND_E = -5.0
+[    0.64] param MPC_Z_V_AUTO_UP = 3.0
+[    0.73] param MPC_Z_V_AUTO_DN = 2.0
+[    1.26] waiting for global position / home
+[   11.83] mission uploaded
+[   12.05] armed
+[   12.14] mission started
+[   56.02] takeoff point reached
+[  381.83] leg done: executed 326 s vs twin 240 s; kappa = 1.358
+[  381.83] arrived view task 0
+[  382.04] trigger
+[  386.44] replanned and resumed
+[  386.45] arrived view task 0
+[  417.25] departed view task 0
+[  422.85] leg done: executed 6 s vs twin 4 s; kappa = 1.357
+[  422.85] arrived view task 1
+[  454.21] departed view task 1
+[  645.44] leg done: executed 191 s vs twin 140 s; kappa = 1.360
+[  645.44] arrived view task 2
+[  676.66] departed view task 2
+[  680.84] leg done: executed 4 s vs twin 2 s; kappa = 1.364
+[  680.84] arrived view task 3
+[  711.46] departed view task 3
+[  732.08] leg done: executed 21 s vs twin 17 s; kappa = 1.356
+[  732.08] arrived view task 4
+[  763.45] departed view task 4
+[  768.04] leg done: executed 5 s vs twin 3 s; kappa = 1.357
+[  768.04] arrived view task 5
+[  798.26] departed view task 5
+[  808.65] leg done: executed 10 s vs twin 5 s; kappa = 1.364
+[  808.65] arrived view task 6
+[  838.46] departed view task 6
+[  842.86] leg done: executed 4 s vs twin 2 s; kappa = 1.368
+[  842.86] arrived view task 7
+[  872.88] departed view task 7
+[  895.45] leg done: executed 23 s vs twin 17 s; kappa = 1.365
+[  895.45] arrived view task 8
+[  926.05] departed view task 8
+[  930.45] leg done: executed 4 s vs twin 3 s; kappa = 1.365
+[  930.45] arrived view task 9
+[  960.67] departed view task 9
+[ 1382.05] final descent
+[ 1456.30] done: 10/13 tasks, twin energy 1233 kJ (85.6 % of usable), 1444 s
+[ 1456.45] downloading ULog 2026-11-24T17:36:00Z (80.8 MB)
+[ 1636.18] ULog saved

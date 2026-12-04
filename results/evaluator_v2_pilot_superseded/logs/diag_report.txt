@@ -1,0 +1,97 @@
+diagnosis time: 2026-11-04T17:40:59
+total CPU % (5 s): 2.9
+memory used %: 14.5
+
+python processes (pid, CPU % of one core, started, memory MB, command):
+10080 0.0 10:47:50 48 [python] python\revision_runner.py --workers 8 --resume
+23180 0.0 10:47:50 3 .venv\Scripts\python.exe python\revision_runner.py --workers 8 --resume
+
+============================== py-spy dump pid 10080
+    Process 10080: "[python]" python\revision_runner.py --workers 8 --resume 
+    Python v3.12.4 ([python])
+    
+    Thread 23152 (idle): "MainThread"
+        Condition.wait (threading.py:355)
+        Event.wait (threading.py:655)
+        as_completed (concurrent\futures\_base.py:243)
+        run_pool (revision_runner.py:309)
+        main (revision_runner.py:404)
+        <module> (revision_runner.py:418)
+    Thread 23276 (idle): "Thread-1"
+        _exhaustive_wait (multiprocessing\connection.py:1016)
+        wait (multiprocessing\connection.py:1084)
+        _ExecutorManagerThread.wait_result_broken_or_wakeup (concurrent\futures\process.py:426)
+        _ExecutorManagerThread.run (concurrent\futures\process.py:353)
+        Thread._bootstrap_inner (threading.py:1073)
+        Thread._bootstrap (threading.py:1030)
+    Thread 23540 (idle): "QueueFeederThread"
+        Condition.wait (threading.py:355)
+        Queue._feed (multiprocessing\queues.py:251)
+        Thread.run (threading.py:1010)
+        Thread._bootstrap_inner (threading.py:1073)
+        Thread._bootstrap (threading.py:1030)
+============================== py-spy dump pid 23180
+    Error: Failed to find python version from target process
+
+result files per stage:
+  S1: 60 csv, 0 tmp, newest 11-03 23:21:05
+  S2: 22 csv, 0 tmp, newest 11-04 11:10:53
+  S4: 10 csv, 0 tmp, newest 11-03 22:23:33
+  S5: 210 csv, 0 tmp, newest 11-04 11:07:06
+  S6: 18 csv, 0 tmp, newest 11-03 23:10:58
+
+newest 10 result files:
+   11-04 11:09:14 S2/beech_ridge__z3_v8_l1_r1.csv
+   11-04 11:09:16 S2/beech_ridge__z3_v8_l1_r2.csv
+   11-04 11:10:06 S2/beech_ridge__z3_v8_l1_r3.csv
+   11-04 11:10:10 S2/beech_ridge__z3_v8_l2_r1.csv
+   11-04 11:10:28 S2/beech_ridge__z3_v8_l2_r2.csv
+   11-04 11:10:32 S2/beech_ridge__z4_v8_l0_r1.csv
+   11-04 11:10:36 S2/beech_ridge__z4_v8_l0_r3.csv
+   11-04 11:10:36 S2/beech_ridge__z4_v8_l0_r2.csv
+   11-04 11:10:38 S2/beech_ridge__z4_v8_l1_r1.csv
+   11-04 11:10:53 S2/beech_ridge__z3_v8_l2_r3.csv
+
+S2 expected 405, missing 383; first 40 missing:
+   beech_ridge__z1_v4_l0_r1.csv
+   beech_ridge__z1_v4_l0_r2.csv
+   beech_ridge__z1_v4_l0_r3.csv
+   beech_ridge__z1_v4_l1_r1.csv
+   beech_ridge__z1_v4_l1_r2.csv
+   beech_ridge__z1_v4_l1_r3.csv
+   beech_ridge__z1_v4_l2_r1.csv
+   beech_ridge__z1_v4_l2_r2.csv
+   beech_ridge__z1_v4_l2_r3.csv
+   beech_ridge__z3_v4_l0_r1.csv
+   beech_ridge__z3_v4_l0_r2.csv
+   beech_ridge__z3_v4_l0_r3.csv
+   beech_ridge__z3_v4_l1_r1.csv
+   beech_ridge__z3_v4_l1_r2.csv
+   beech_ridge__z3_v4_l1_r3.csv
+   beech_ridge__z3_v4_l2_r1.csv
+   beech_ridge__z3_v4_l2_r2.csv
+   beech_ridge__z3_v4_l2_r3.csv
+   beech_ridge__z4_v4_l0_r1.csv
+   beech_ridge__z4_v4_l0_r2.csv
+   beech_ridge__z4_v4_l0_r3.csv
+   beech_ridge__z4_v4_l1_r1.csv
+   beech_ridge__z4_v4_l1_r2.csv
+   beech_ridge__z4_v4_l1_r3.csv
+   beech_ridge__z4_v4_l2_r1.csv
+   beech_ridge__z4_v4_l2_r2.csv
+   beech_ridge__z4_v4_l2_r3.csv
+   beech_ridge__z4_v8_l1_r2.csv
+   beech_ridge__z4_v8_l1_r3.csv
+   beech_ridge__z4_v8_l2_r1.csv
+   beech_ridge__z4_v8_l2_r2.csv
+   beech_ridge__z4_v8_l2_r3.csv
+   beech_ridge__z5_v4_l0_r1.csv
+   beech_ridge__z5_v4_l0_r2.csv
+   beech_ridge__z5_v4_l0_r3.csv
+   beech_ridge__z5_v4_l1_r1.csv
+   beech_ridge__z5_v4_l1_r2.csv
+   beech_ridge__z5_v4_l1_r3.csv
+   beech_ridge__z5_v4_l2_r1.csv
+   beech_ridge__z5_v4_l2_r2.csv
+
+errors.log: absent

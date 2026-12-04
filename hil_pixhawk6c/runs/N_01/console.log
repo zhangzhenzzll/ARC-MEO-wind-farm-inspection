@@ -1,0 +1,63 @@
+[    0.00] connecting serial://COM7:57600
+[    0.34] connected
+[    0.42] param SIH_LOC_LAT0 = 40.8080117
+[    0.55] param SIH_LOC_LON0 = -76.3055131
+[    0.70] param SIH_LOC_H0 = 512.4394047967928
+[    0.90] param SIH_WIND_N = -9.184850993605148e-16
+[    1.06] param SIH_WIND_E = -5.0
+[    1.23] param SIH_KDV = 0.2
+[    1.41] param MPC_XY_CRUISE = 9.0
+[    1.54] param MPC_XY_VEL_MAX = 12.0
+[    1.63] param MPC_Z_VEL_MAX_UP = 3.0
+[    1.71] param MPC_Z_VEL_MAX_DN = 2.0
+[    1.81] param MPC_TKO_SPEED = 3.0
+[    7.90] param EKF2_GPS_DELAY not set (ParamError: TIMEOUT: 'Timeout'; origin: set_param_float(); params: ('EKF2_GPS_DELAY', 0.0); ParamError: TIMEOUT: 'Timeout'; origin: set_param_int(); params: ('EKF2_GPS_DELAY', 0))
+[    7.97] param MIS_DIST_1WP = 0.0
+[   14.07] param MIS_DIST_WPS not set (ParamError: TIMEOUT: 'Timeout'; origin: set_param_float(); params: ('MIS_DIST_WPS', 0.0); ParamError: TIMEOUT: 'Timeout'; origin: set_param_int(); params: ('MIS_DIST_WPS', 0))
+[   14.16] param COM_RC_IN_MODE = 4
+[   14.25] param NAV_RCL_ACT = 0
+[   14.34] param NAV_DLL_ACT = 0
+[   14.34] parameters written; rebooting autopilot (wait ~20 s, then run without --setup)
+[    0.00] connecting serial://COM7:57600
+[    0.32] connected
+[    0.36] param SIH_WIND_N = -9.184850993605148e-16
+[    0.45] param SIH_WIND_E = -5.0
+[    0.92] waiting for global position / home
+[   10.86] mission uploaded
+[   10.99] armed
+[   11.06] mission started
+[   55.10] takeoff point reached
+[  396.67] arrived view task 0
+[  427.50] departed view task 0
+[  433.07] arrived view task 1
+[  464.67] departed view task 1
+[  645.89] arrived view task 2
+[  675.90] departed view task 2
+[  680.30] arrived view task 3
+[  710.71] departed view task 3
+[  734.82] arrived view task 4
+[  766.50] departed view task 4
+[  771.39] arrived view task 5
+[  802.13] departed view task 5
+[  812.70] arrived view task 6
+[  842.51] departed view task 6
+[  846.88] arrived view task 7
+[  877.28] departed view task 7
+[  901.69] arrived view task 8
+[  932.71] departed view task 8
+[  937.91] arrived view task 9
+[  968.50] departed view task 9
+[ 1012.53] trigger
+[ 1016.58] replanned and resumed
+[ 1104.90] arrived view task 10
+[ 1135.12] departed view task 10
+[ 1138.32] trigger
+[ 1142.25] replanned and resumed
+[ 1162.70] trigger
+[ 1165.41] replanned and resumed
+[ 1165.41] arrived view task 11
+[ 1197.53] departed view task 11
+[ 1683.68] final descent
+[ 1776.32] done: 12/13 tasks, twin energy 1498 kJ (104.0 % of usable), 1765 s
+[ 1776.38] downloading ULog 2026-11-24T16:57:22Z (98.7 MB)
+[ 2024.83] ULog saved

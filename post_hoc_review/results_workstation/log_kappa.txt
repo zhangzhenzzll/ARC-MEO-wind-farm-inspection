@@ -1,0 +1,126 @@
+  20/134
+  40/134
+  60/134
+  80/134
+  100/134
+  120/134
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.0, 'mode': 'energy', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.0, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.15, 'mode': 'energy', 'plans': 90, 'feasible': 89, 'share': 0.9889}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.15, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.25, 'mode': 'energy', 'plans': 90, 'feasible': 82, 'share': 0.9111}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.25, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.33, 'mode': 'energy', 'plans': 90, 'feasible': 80, 'share': 0.8889}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.33, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.4, 'mode': 'energy', 'plans': 90, 'feasible': 80, 'share': 0.8889}
+{'stage': 'S1', 'method': 'ARC-MEO v5', 'kappa': 1.4, 'mode': 'time', 'plans': 90, 'feasible': 89, 'share': 0.9889}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.0, 'mode': 'energy', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.0, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.15, 'mode': 'energy', 'plans': 90, 'feasible': 30, 'share': 0.3333}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.15, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.25, 'mode': 'energy', 'plans': 90, 'feasible': 30, 'share': 0.3333}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.25, 'mode': 'time', 'plans': 90, 'feasible': 40, 'share': 0.4444}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.33, 'mode': 'energy', 'plans': 90, 'feasible': 30, 'share': 0.3333}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.33, 'mode': 'time', 'plans': 90, 'feasible': 30, 'share': 0.3333}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.4, 'mode': 'energy', 'plans': 90, 'feasible': 10, 'share': 0.1111}
+{'stage': 'S1', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.4, 'mode': 'time', 'plans': 90, 'feasible': 30, 'share': 0.3333}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.0, 'mode': 'energy', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.0, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.15, 'mode': 'energy', 'plans': 90, 'feasible': 60, 'share': 0.6667}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.15, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.25, 'mode': 'energy', 'plans': 90, 'feasible': 41, 'share': 0.4556}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.25, 'mode': 'time', 'plans': 90, 'feasible': 84, 'share': 0.9333}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.33, 'mode': 'energy', 'plans': 90, 'feasible': 41, 'share': 0.4556}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.33, 'mode': 'time', 'plans': 90, 'feasible': 61, 'share': 0.6778}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.4, 'mode': 'energy', 'plans': 90, 'feasible': 39, 'share': 0.4333}
+{'stage': 'S1', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.4, 'mode': 'time', 'plans': 90, 'feasible': 43, 'share': 0.4778}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.0, 'mode': 'energy', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.0, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.15, 'mode': 'energy', 'plans': 90, 'feasible': 57, 'share': 0.6333}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.15, 'mode': 'time', 'plans': 90, 'feasible': 90, 'share': 1.0}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.25, 'mode': 'energy', 'plans': 90, 'feasible': 52, 'share': 0.5778}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.25, 'mode': 'time', 'plans': 90, 'feasible': 80, 'share': 0.8889}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.33, 'mode': 'energy', 'plans': 90, 'feasible': 46, 'share': 0.5111}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.33, 'mode': 'time', 'plans': 90, 'feasible': 63, 'share': 0.7}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.4, 'mode': 'energy', 'plans': 90, 'feasible': 41, 'share': 0.4556}
+{'stage': 'S1', 'method': 'Standard ALNS (equal time)', 'kappa': 1.4, 'mode': 'time', 'plans': 90, 'feasible': 54, 'share': 0.6}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.0, 'mode': 'energy', 'plans': 346, 'feasible': 346, 'share': 1.0}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.0, 'mode': 'time', 'plans': 346, 'feasible': 346, 'share': 1.0}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.15, 'mode': 'energy', 'plans': 346, 'feasible': 294, 'share': 0.8497}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.15, 'mode': 'time', 'plans': 346, 'feasible': 346, 'share': 1.0}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.25, 'mode': 'energy', 'plans': 346, 'feasible': 283, 'share': 0.8179}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.25, 'mode': 'time', 'plans': 346, 'feasible': 335, 'share': 0.9682}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.33, 'mode': 'energy', 'plans': 346, 'feasible': 272, 'share': 0.7861}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.33, 'mode': 'time', 'plans': 346, 'feasible': 302, 'share': 0.8728}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.4, 'mode': 'energy', 'plans': 346, 'feasible': 248, 'share': 0.7168}
+{'stage': 'S2', 'method': 'ARC-MEO v5', 'kappa': 1.4, 'mode': 'time', 'plans': 346, 'feasible': 285, 'share': 0.8237}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.0, 'mode': 'energy', 'plans': 327, 'feasible': 327, 'share': 1.0}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.0, 'mode': 'time', 'plans': 327, 'feasible': 327, 'share': 1.0}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.15, 'mode': 'energy', 'plans': 327, 'feasible': 282, 'share': 0.8624}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.15, 'mode': 'time', 'plans': 327, 'feasible': 327, 'share': 1.0}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.25, 'mode': 'energy', 'plans': 327, 'feasible': 264, 'share': 0.8073}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.25, 'mode': 'time', 'plans': 327, 'feasible': 306, 'share': 0.9358}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.33, 'mode': 'energy', 'plans': 327, 'feasible': 237, 'share': 0.7248}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.33, 'mode': 'time', 'plans': 327, 'feasible': 279, 'share': 0.8532}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.4, 'mode': 'energy', 'plans': 327, 'feasible': 222, 'share': 0.6789}
+{'stage': 'S2', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.4, 'mode': 'time', 'plans': 327, 'feasible': 264, 'share': 0.8073}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.0, 'mode': 'energy', 'plans': 340, 'feasible': 340, 'share': 1.0}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.0, 'mode': 'time', 'plans': 340, 'feasible': 340, 'share': 1.0}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.15, 'mode': 'energy', 'plans': 340, 'feasible': 299, 'share': 0.8794}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.15, 'mode': 'time', 'plans': 340, 'feasible': 340, 'share': 1.0}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.25, 'mode': 'energy', 'plans': 340, 'feasible': 287, 'share': 0.8441}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.25, 'mode': 'time', 'plans': 340, 'feasible': 326, 'share': 0.9588}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.33, 'mode': 'energy', 'plans': 340, 'feasible': 277, 'share': 0.8147}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.33, 'mode': 'time', 'plans': 340, 'feasible': 296, 'share': 0.8706}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.4, 'mode': 'energy', 'plans': 340, 'feasible': 255, 'share': 0.75}
+{'stage': 'S2', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.4, 'mode': 'time', 'plans': 340, 'feasible': 287, 'share': 0.8441}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.0, 'mode': 'energy', 'plans': 339, 'feasible': 339, 'share': 1.0}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.0, 'mode': 'time', 'plans': 339, 'feasible': 339, 'share': 1.0}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.15, 'mode': 'energy', 'plans': 339, 'feasible': 300, 'share': 0.885}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.15, 'mode': 'time', 'plans': 339, 'feasible': 339, 'share': 1.0}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.25, 'mode': 'energy', 'plans': 339, 'feasible': 293, 'share': 0.8643}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.25, 'mode': 'time', 'plans': 339, 'feasible': 329, 'share': 0.9705}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.33, 'mode': 'energy', 'plans': 339, 'feasible': 282, 'share': 0.8319}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.33, 'mode': 'time', 'plans': 339, 'feasible': 297, 'share': 0.8761}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.4, 'mode': 'energy', 'plans': 339, 'feasible': 254, 'share': 0.7493}
+{'stage': 'S2', 'method': 'Standard ALNS (equal time)', 'kappa': 1.4, 'mode': 'time', 'plans': 339, 'feasible': 293, 'share': 0.8643}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.0, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.0, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.15, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.15, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.25, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.25, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.33, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.33, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.4, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'ARC-MEO v5', 'kappa': 1.4, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.0, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.0, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.15, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.15, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.25, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.25, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.33, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.33, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.4, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'OR-Tools two-stage (equal time)', 'kappa': 1.4, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.0, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.0, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.15, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.15, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.25, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.25, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.33, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.33, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.4, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal FE)', 'kappa': 1.4, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.0, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.0, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.15, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.15, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.25, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.25, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.33, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.33, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.4, 'mode': 'energy', 'plans': 27, 'feasible': 27, 'share': 1.0}
+{'stage': 'S6', 'method': 'Standard ALNS (equal time)', 'kappa': 1.4, 'mode': 'time', 'plans': 27, 'feasible': 27, 'share': 1.0}

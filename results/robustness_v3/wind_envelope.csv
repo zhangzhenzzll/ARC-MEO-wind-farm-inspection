@@ -1,0 +1,49 @@
+task_count,method,wind_from,max_speed_all_plans_feasible
+52,ARC-MEO v5,0.0,12.0
+52,ARC-MEO v5,45.0,12.0
+52,ARC-MEO v5,90.0,12.0
+52,ARC-MEO v5,135.0,12.0
+52,ARC-MEO v5,180.0,12.0
+52,ARC-MEO v5,225.0,12.0
+52,ARC-MEO v5,270.0,12.0
+52,ARC-MEO v5,315.0,12.0
+52,Standard ALNS (equal FE),0.0,12.0
+52,Standard ALNS (equal FE),45.0,12.0
+52,Standard ALNS (equal FE),90.0,12.0
+52,Standard ALNS (equal FE),135.0,12.0
+52,Standard ALNS (equal FE),180.0,12.0
+52,Standard ALNS (equal FE),225.0,12.0
+52,Standard ALNS (equal FE),270.0,12.0
+52,Standard ALNS (equal FE),315.0,12.0
+104,ARC-MEO v5,0.0,12.0
+104,ARC-MEO v5,45.0,12.0
+104,ARC-MEO v5,90.0,12.0
+104,ARC-MEO v5,135.0,12.0
+104,ARC-MEO v5,180.0,12.0
+104,ARC-MEO v5,225.0,12.0
+104,ARC-MEO v5,270.0,12.0
+104,ARC-MEO v5,315.0,12.0
+104,Standard ALNS (equal FE),0.0,8.0
+104,Standard ALNS (equal FE),45.0,5.0
+104,Standard ALNS (equal FE),90.0,5.0
+104,Standard ALNS (equal FE),135.0,5.0
+104,Standard ALNS (equal FE),180.0,8.0
+104,Standard ALNS (equal FE),225.0,5.0
+104,Standard ALNS (equal FE),270.0,5.0
+104,Standard ALNS (equal FE),315.0,5.0
+156,ARC-MEO v5,0.0,10.0
+156,ARC-MEO v5,45.0,10.0
+156,ARC-MEO v5,90.0,8.0
+156,ARC-MEO v5,135.0,10.0
+156,ARC-MEO v5,180.0,10.0
+156,ARC-MEO v5,225.0,10.0
+156,ARC-MEO v5,270.0,8.0
+156,ARC-MEO v5,315.0,10.0
+156,Standard ALNS (equal FE),0.0,5.0
+156,Standard ALNS (equal FE),45.0,5.0
+156,Standard ALNS (equal FE),90.0,5.0
+156,Standard ALNS (equal FE),135.0,5.0
+156,Standard ALNS (equal FE),180.0,5.0
+156,Standard ALNS (equal FE),225.0,5.0
+156,Standard ALNS (equal FE),270.0,5.0
+156,Standard ALNS (equal FE),315.0,5.0

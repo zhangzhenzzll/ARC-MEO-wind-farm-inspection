@@ -1,0 +1,82 @@
+instance_id,run,site,zone,status
+0,1,beech_ridge,beech_ridge__z5,included
+0,2,beech_ridge,beech_ridge__z5,included
+0,3,beech_ridge,beech_ridge__z5,included
+1,1,beech_ridge,beech_ridge__z5,included
+1,2,beech_ridge,beech_ridge__z5,included
+1,3,beech_ridge,beech_ridge__z5,included
+2,1,beech_ridge,beech_ridge__z5,included
+2,2,beech_ridge,beech_ridge__z5,included
+2,3,beech_ridge,beech_ridge__z5,included
+3,1,bingham,bingham__z8,included
+3,2,bingham,bingham__z8,included
+3,3,bingham,bingham__z8,included
+4,1,bingham,bingham__z8,included
+4,2,bingham,bingham__z8,included
+4,3,bingham,bingham__z8,included
+5,1,bingham,bingham__z8,included
+5,2,bingham,bingham__z8,included
+5,3,bingham,bingham__z8,included
+6,1,north_sky_river,north_sky_river__z2,included
+6,2,north_sky_river,north_sky_river__z2,included
+6,3,north_sky_river,north_sky_river__z2,included
+7,1,north_sky_river,north_sky_river__z2,included
+7,2,north_sky_river,north_sky_river__z2,included
+7,3,north_sky_river,north_sky_river__z2,included
+8,1,north_sky_river,north_sky_river__z2,included
+8,2,north_sky_river,north_sky_river__z2,included
+8,3,north_sky_river,north_sky_river__z2,included
+9,1,north_sky_river,north_sky_river__z4,included
+9,2,north_sky_river,north_sky_river__z4,included
+9,3,north_sky_river,north_sky_river__z4,included
+10,1,north_sky_river,north_sky_river__z4,included
+10,2,north_sky_river,north_sky_river__z4,included
+10,3,north_sky_river,north_sky_river__z4,included
+11,1,north_sky_river,north_sky_river__z4,included
+11,2,north_sky_river,north_sky_river__z4,included
+11,3,north_sky_river,north_sky_river__z4,included
+12,1,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+12,2,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+12,3,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+13,1,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+13,2,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+13,3,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+14,1,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+14,2,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+14,3,north_sky_river,north_sky_river__z5,excluded: proven infeasible (no K-subset passes C1-C4 (most frequent: C1_disconnected))
+15,1,north_sky_river,north_sky_river__z6,included
+15,2,north_sky_river,north_sky_river__z6,included
+15,3,north_sky_river,north_sky_river__z6,included
+16,1,north_sky_river,north_sky_river__z6,included
+16,2,north_sky_river,north_sky_river__z6,included
+16,3,north_sky_river,north_sky_river__z6,included
+17,1,north_sky_river,north_sky_river__z6,included
+17,2,north_sky_river,north_sky_river__z6,included
+17,3,north_sky_river,north_sky_river__z6,included
+18,1,north_sky_river,north_sky_river__z7,included
+18,2,north_sky_river,north_sky_river__z7,included
+18,3,north_sky_river,north_sky_river__z7,included
+19,1,north_sky_river,north_sky_river__z7,included
+19,2,north_sky_river,north_sky_river__z7,included
+19,3,north_sky_river,north_sky_river__z7,included
+20,1,north_sky_river,north_sky_river__z7,included
+20,2,north_sky_river,north_sky_river__z7,included
+20,3,north_sky_river,north_sky_river__z7,included
+21,1,north_sky_river,north_sky_river__z8,included
+21,2,north_sky_river,north_sky_river__z8,included
+21,3,north_sky_river,north_sky_river__z8,included
+22,1,north_sky_river,north_sky_river__z8,included
+22,2,north_sky_river,north_sky_river__z8,included
+22,3,north_sky_river,north_sky_river__z8,included
+23,1,north_sky_river,north_sky_river__z8,included
+23,2,north_sky_river,north_sky_river__z8,included
+23,3,north_sky_river,north_sky_river__z8,included
+24,1,north_sky_river,north_sky_river__z9,included
+24,2,north_sky_river,north_sky_river__z9,included
+24,3,north_sky_river,north_sky_river__z9,included
+25,1,north_sky_river,north_sky_river__z9,included
+25,2,north_sky_river,north_sky_river__z9,included
+25,3,north_sky_river,north_sky_river__z9,included
+26,1,north_sky_river,north_sky_river__z9,included
+26,2,north_sky_river,north_sky_river__z9,included
+26,3,north_sky_river,north_sky_river__z9,included

@@ -1,0 +1,9 @@
+event,method,viol_type,runs
+Combined Disturbance,ANS (native operators),battery,1
+Combined Disturbance,Grounded Memetic GA-VND,battery,7
+Combined Disturbance,Grounded Memetic GA-VND,uplink,1
+Severe Combined,ANS (native operators),battery,1
+Severe Combined,Grounded Memetic GA-VND,battery,8
+Three-Base Outage,ANS (native operators),battery,1
+Three-Base Outage,Grounded Memetic GA-VND,battery,9
+Two-Base Outage,Grounded Memetic GA-VND,battery,7

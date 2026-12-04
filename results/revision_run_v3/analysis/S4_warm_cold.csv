@@ -1,0 +1,25 @@
+event,comparison,wins,losses,mean_gain,p
+Combined Disturbance,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),8,2,0.09196452225364879,0.013671875
+Combined Disturbance,Standard ALNS (warm start) vs Standard ALNS (equal FE),6,1,0.09345876495340803,0.03125
+Combined Disturbance,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),10,0,0.11527660300834981,0.001953125
+Data Surge,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),4,6,-0.008858246381733182,0.4921875
+Data Surge,Standard ALNS (warm start) vs Standard ALNS (equal FE),8,2,0.044670048420604756,0.10546875
+Data Surge,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),10,0,0.16249459368394667,0.001953125
+Nominal,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),0,0,0.0,1.0
+Nominal,Standard ALNS (warm start) vs Standard ALNS (equal FE),0,0,0.0,1.0
+Nominal,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),8,2,0.07683845393933382,0.048828125
+RF Shadow,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),8,2,0.051693767842229475,0.064453125
+RF Shadow,Standard ALNS (warm start) vs Standard ALNS (equal FE),7,3,0.03155743074865995,0.322265625
+RF Shadow,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),10,0,0.13769592110452464,0.001953125
+Recovery,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),7,3,0.07938098183145285,0.048828125
+Recovery,Standard ALNS (warm start) vs Standard ALNS (equal FE),5,5,-0.012634950691459323,0.921875
+Recovery,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),10,0,0.168854386462246,0.001953125
+Severe Combined,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),9,1,0.14720922112856982,0.005859375
+Severe Combined,Standard ALNS (warm start) vs Standard ALNS (equal FE),7,3,0.06672781889395338,0.193359375
+Severe Combined,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),10,0,0.07692630439027397,0.001953125
+Three-Base Outage,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),7,3,0.0583377409469648,0.064453125
+Three-Base Outage,Standard ALNS (warm start) vs Standard ALNS (equal FE),6,1,0.07383614455209368,0.03125
+Three-Base Outage,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),9,1,0.08963365283775886,0.005859375
+Two-Base Outage,ARC-MEO v5 (warm start) vs ARC-MEO v5 (cold start),6,4,0.05073834405133511,0.193359375
+Two-Base Outage,Standard ALNS (warm start) vs Standard ALNS (equal FE),6,2,0.061638273576203065,0.078125
+Two-Base Outage,ARC-MEO v5 (warm start) vs Standard ALNS (warm start),8,2,0.06670979907745363,0.10546875

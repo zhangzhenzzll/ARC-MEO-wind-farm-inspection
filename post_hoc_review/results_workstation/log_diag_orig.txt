@@ -1,0 +1,10 @@
+orig Combined Disturbance 1 0 1.02 0 1
+orig Combined Disturbance 2 0 1.077 0 1
+orig Combined Disturbance 3 0 1.041 0 1
+orig Combined Disturbance 4 0 1.041 0 1
+orig Combined Disturbance 5 1 0.898 0 1
+orig Combined Disturbance 6 1 0.963 0 1
+orig Combined Disturbance 7 0 1.065 0 1
+orig Combined Disturbance 8 0 1.042 0 1
+orig Combined Disturbance 9 0 1.041 0 1
+orig Combined Disturbance 10 0 1.064 0 1

@@ -1,0 +1,121 @@
+stage,method,kappa,mode,plans,feasible,share
+S1,ARC-MEO v5,1.0,energy,90,90,1.0
+S1,ARC-MEO v5,1.0,time,90,90,1.0
+S1,ARC-MEO v5,1.15,energy,90,89,0.9889
+S1,ARC-MEO v5,1.15,time,90,90,1.0
+S1,ARC-MEO v5,1.25,energy,90,82,0.9111
+S1,ARC-MEO v5,1.25,time,90,90,1.0
+S1,ARC-MEO v5,1.33,energy,90,80,0.8889
+S1,ARC-MEO v5,1.33,time,90,90,1.0
+S1,ARC-MEO v5,1.4,energy,90,80,0.8889
+S1,ARC-MEO v5,1.4,time,90,89,0.9889
+S1,OR-Tools two-stage (equal time),1.0,energy,90,90,1.0
+S1,OR-Tools two-stage (equal time),1.0,time,90,90,1.0
+S1,OR-Tools two-stage (equal time),1.15,energy,90,30,0.3333
+S1,OR-Tools two-stage (equal time),1.15,time,90,90,1.0
+S1,OR-Tools two-stage (equal time),1.25,energy,90,30,0.3333
+S1,OR-Tools two-stage (equal time),1.25,time,90,40,0.4444
+S1,OR-Tools two-stage (equal time),1.33,energy,90,30,0.3333
+S1,OR-Tools two-stage (equal time),1.33,time,90,30,0.3333
+S1,OR-Tools two-stage (equal time),1.4,energy,90,10,0.1111
+S1,OR-Tools two-stage (equal time),1.4,time,90,30,0.3333
+S1,Standard ALNS (equal FE),1.0,energy,90,90,1.0
+S1,Standard ALNS (equal FE),1.0,time,90,90,1.0
+S1,Standard ALNS (equal FE),1.15,energy,90,60,0.6667
+S1,Standard ALNS (equal FE),1.15,time,90,90,1.0
+S1,Standard ALNS (equal FE),1.25,energy,90,41,0.4556
+S1,Standard ALNS (equal FE),1.25,time,90,84,0.9333
+S1,Standard ALNS (equal FE),1.33,energy,90,41,0.4556
+S1,Standard ALNS (equal FE),1.33,time,90,61,0.6778
+S1,Standard ALNS (equal FE),1.4,energy,90,39,0.4333
+S1,Standard ALNS (equal FE),1.4,time,90,43,0.4778
+S1,Standard ALNS (equal time),1.0,energy,90,90,1.0
+S1,Standard ALNS (equal time),1.0,time,90,90,1.0
+S1,Standard ALNS (equal time),1.15,energy,90,57,0.6333
+S1,Standard ALNS (equal time),1.15,time,90,90,1.0
+S1,Standard ALNS (equal time),1.25,energy,90,52,0.5778
+S1,Standard ALNS (equal time),1.25,time,90,80,0.8889
+S1,Standard ALNS (equal time),1.33,energy,90,46,0.5111
+S1,Standard ALNS (equal time),1.33,time,90,63,0.7
+S1,Standard ALNS (equal time),1.4,energy,90,41,0.4556
+S1,Standard ALNS (equal time),1.4,time,90,54,0.6
+S2,ARC-MEO v5,1.0,energy,346,346,1.0
+S2,ARC-MEO v5,1.0,time,346,346,1.0
+S2,ARC-MEO v5,1.15,energy,346,294,0.8497
+S2,ARC-MEO v5,1.15,time,346,346,1.0
+S2,ARC-MEO v5,1.25,energy,346,283,0.8179
+S2,ARC-MEO v5,1.25,time,346,335,0.9682
+S2,ARC-MEO v5,1.33,energy,346,272,0.7861
+S2,ARC-MEO v5,1.33,time,346,302,0.8728
+S2,ARC-MEO v5,1.4,energy,346,248,0.7168
+S2,ARC-MEO v5,1.4,time,346,285,0.8237
+S2,OR-Tools two-stage (equal time),1.0,energy,327,327,1.0
+S2,OR-Tools two-stage (equal time),1.0,time,327,327,1.0
+S2,OR-Tools two-stage (equal time),1.15,energy,327,282,0.8624
+S2,OR-Tools two-stage (equal time),1.15,time,327,327,1.0
+S2,OR-Tools two-stage (equal time),1.25,energy,327,264,0.8073
+S2,OR-Tools two-stage (equal time),1.25,time,327,306,0.9358
+S2,OR-Tools two-stage (equal time),1.33,energy,327,237,0.7248
+S2,OR-Tools two-stage (equal time),1.33,time,327,279,0.8532
+S2,OR-Tools two-stage (equal time),1.4,energy,327,222,0.6789
+S2,OR-Tools two-stage (equal time),1.4,time,327,264,0.8073
+S2,Standard ALNS (equal FE),1.0,energy,340,340,1.0
+S2,Standard ALNS (equal FE),1.0,time,340,340,1.0
+S2,Standard ALNS (equal FE),1.15,energy,340,299,0.8794
+S2,Standard ALNS (equal FE),1.15,time,340,340,1.0
+S2,Standard ALNS (equal FE),1.25,energy,340,287,0.8441
+S2,Standard ALNS (equal FE),1.25,time,340,326,0.9588
+S2,Standard ALNS (equal FE),1.33,energy,340,277,0.8147
+S2,Standard ALNS (equal FE),1.33,time,340,296,0.8706
+S2,Standard ALNS (equal FE),1.4,energy,340,255,0.75
+S2,Standard ALNS (equal FE),1.4,time,340,287,0.8441
+S2,Standard ALNS (equal time),1.0,energy,339,339,1.0
+S2,Standard ALNS (equal time),1.0,time,339,339,1.0
+S2,Standard ALNS (equal time),1.15,energy,339,300,0.885
+S2,Standard ALNS (equal time),1.15,time,339,339,1.0
+S2,Standard ALNS (equal time),1.25,energy,339,293,0.8643
+S2,Standard ALNS (equal time),1.25,time,339,329,0.9705
+S2,Standard ALNS (equal time),1.33,energy,339,282,0.8319
+S2,Standard ALNS (equal time),1.33,time,339,297,0.8761
+S2,Standard ALNS (equal time),1.4,energy,339,254,0.7493
+S2,Standard ALNS (equal time),1.4,time,339,293,0.8643
+S6,ARC-MEO v5,1.0,energy,27,27,1.0
+S6,ARC-MEO v5,1.0,time,27,27,1.0
+S6,ARC-MEO v5,1.15,energy,27,27,1.0
+S6,ARC-MEO v5,1.15,time,27,27,1.0
+S6,ARC-MEO v5,1.25,energy,27,27,1.0
+S6,ARC-MEO v5,1.25,time,27,27,1.0
+S6,ARC-MEO v5,1.33,energy,27,27,1.0
+S6,ARC-MEO v5,1.33,time,27,27,1.0
+S6,ARC-MEO v5,1.4,energy,27,27,1.0
+S6,ARC-MEO v5,1.4,time,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.0,energy,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.0,time,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.15,energy,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.15,time,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.25,energy,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.25,time,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.33,energy,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.33,time,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.4,energy,27,27,1.0
+S6,OR-Tools two-stage (equal time),1.4,time,27,27,1.0
+S6,Standard ALNS (equal FE),1.0,energy,27,27,1.0
+S6,Standard ALNS (equal FE),1.0,time,27,27,1.0
+S6,Standard ALNS (equal FE),1.15,energy,27,27,1.0
+S6,Standard ALNS (equal FE),1.15,time,27,27,1.0
+S6,Standard ALNS (equal FE),1.25,energy,27,27,1.0
+S6,Standard ALNS (equal FE),1.25,time,27,27,1.0
+S6,Standard ALNS (equal FE),1.33,energy,27,27,1.0
+S6,Standard ALNS (equal FE),1.33,time,27,27,1.0
+S6,Standard ALNS (equal FE),1.4,energy,27,27,1.0
+S6,Standard ALNS (equal FE),1.4,time,27,27,1.0
+S6,Standard ALNS (equal time),1.0,energy,27,27,1.0
+S6,Standard ALNS (equal time),1.0,time,27,27,1.0
+S6,Standard ALNS (equal time),1.15,energy,27,27,1.0
+S6,Standard ALNS (equal time),1.15,time,27,27,1.0
+S6,Standard ALNS (equal time),1.25,energy,27,27,1.0
+S6,Standard ALNS (equal time),1.25,time,27,27,1.0
+S6,Standard ALNS (equal time),1.33,energy,27,27,1.0
+S6,Standard ALNS (equal time),1.33,time,27,27,1.0
+S6,Standard ALNS (equal time),1.4,energy,27,27,1.0
+S6,Standard ALNS (equal time),1.4,time,27,27,1.0

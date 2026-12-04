@@ -1,0 +1,21 @@
+{
+ "registered_utc": "2026-11-23T10:17:14Z",
+ "sha256": {
+  "python/evaluator_v3.py": "ac2a9667553ee201cc7560901e1b60c91ce7f8216e8580e9558a71672d3de50d",
+  "python/safe_geometry.py": "7e5a0aabb55127258c3f2911c446f0ec89331e0542155f3c2172d416d0cdd458",
+  "python/terrain_candidate.py": "90849b9eff2fdabf0dcd977a43a94ee8b5b05692c282c8308fa5d7c759381015",
+  "python/ortools_isolated_v3.py": "c31ae835209c1b4f79522d4a612b73cc08fc0d514761b98e6400f3f25a38c631",
+  "python/ortools_pickle_child.py": "e4b6361c405137b8e415a89567867665f6eec0519e2a74e25f930d7ed49a9a67",
+  "python/instance_certificate.py": "8b3bf60ca4a2038f26bbb3d30a8455fb9c7671d24059234012b3a63f63f23c9a",
+  "python/revision_runner_v3.py": "545fbb8cd2ea67d38349468a3f85566f91b08094bb91043bb73774980c23c4eb",
+  "python/analyze_v3.py": "bf7a702fa06e1507518f0437627f70d8409ea5a72f2c8e19dce01c0fc1cfc9c4",
+  "python/exact_cardinality_v3.py": "8cd2807d8096199c819c564eaf457c9ae908e94faa39df5f9bcd4151a4f7ceef",
+  "python/run_component_ablation_v3.py": "85c18d143e2c9f2968ff6907b6cbcc58d9120871a1badbdddf6a1cac035b5730",
+  "python/plot_convergence_v3.py": "0cc5af10e42729945aec2ae5fa8e1a8455eb345ce0b39181cb98ce8df37e700a",
+  "python/post_comm_audit_v3.py": "0745d33166fed1f6b9d17d9ae73793a3f6edecd72efbf7376ef0c90a356c2b8d",
+  "python/post_robustness_v3.py": "565a6608cc8554f6e20f1eaf504ac0d5fa1b9489ee4a8592ce74a7b2e90f8497",
+  "python/energy_model_validation.py": "b31e96db62dab2345eb8fe71986261638d8b95baec4e59b6af1ff1be1b327929",
+  "protocol/REVISION_RUN_V3_PROTOCOL.md": "26398b80b51e1ec40e13a18c54f762a86b3e5621a23ce3f1c698576e57d99dd5"
+ },
+ "statement": "Evaluator v3 and the v3 revision-run protocol are fixed before any optimisation under v3."
+}

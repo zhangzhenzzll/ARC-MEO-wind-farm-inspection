@@ -1,0 +1,35 @@
+[    0.00] connecting serial://COM7:57600
+[    0.33] connected
+[    0.41] param SIH_WIND_N = -9.184850993605148e-16
+[    0.49] param SIH_WIND_E = -5.0
+[    0.55] param MPC_Z_V_AUTO_UP = 3.0
+[    0.69] param MPC_Z_V_AUTO_DN = 2.0
+[    1.12] waiting for global position / home
+[   11.65] mission uploaded
+[   11.81] armed
+[   11.90] mission started
+[   55.72] takeoff point reached
+[  396.10] leg done: executed 340 s vs twin 240 s; kappa = 1.418
+[  396.10] arrived view task 0
+[  396.73] trigger
+[  401.49] replanned and resumed
+[  401.49] arrived view task 0
+[  430.91] departed view task 0
+[  436.77] leg done: executed 6 s vs twin 4 s; kappa = 1.417
+[  436.77] arrived view task 1
+[  468.56] departed view task 1
+[  668.96] leg done: executed 200 s vs twin 140 s; kappa = 1.423
+[  668.96] arrived view task 2
+[  698.97] departed view task 2
+[  703.34] leg done: executed 4 s vs twin 2 s; kappa = 1.426
+[  703.34] arrived view task 3
+[  733.33] departed view task 3
+[  754.02] leg done: executed 21 s vs twin 17 s; kappa = 1.416
+[  754.02] arrived view task 4
+[  756.26] wind event injected in SIH
+[  766.14] twin wind updated (SCADA)
+[  766.56] trigger
+[  769.55] replanned and resumed
+[  769.55] arrived view task 4
+[  787.13] departed view task 4
+[  906.44] trigger

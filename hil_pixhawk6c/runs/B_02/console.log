@@ -1,0 +1,40 @@
+[    0.00] connecting serial://COM7:57600
+[    0.07] connected
+[    0.13] param SIH_WIND_N = -9.184850993605148e-16
+[    0.23] param SIH_WIND_E = -5.0
+[    0.32] param MPC_Z_V_AUTO_UP = 3.0
+[    0.42] param MPC_Z_V_AUTO_DN = 2.0
+[    0.80] waiting for global position / home
+[   10.47] mission uploaded
+[   10.65] armed
+[   10.74] mission started
+[   54.69] takeoff point reached
+[  388.50] leg done: executed 334 s vs twin 240 s; kappa = 1.391
+[  388.50] arrived view task 0
+[  388.71] trigger
+[  393.61] replanned and resumed
+[  393.61] arrived view task 0
+[  424.70] departed view task 0
+[  430.29] leg done: executed 6 s vs twin 4 s; kappa = 1.389
+[  430.29] arrived view task 1
+[  462.04] departed view task 1
+[  653.10] leg done: executed 191 s vs twin 140 s; kappa = 1.381
+[  653.10] arrived view task 2
+[  683.51] departed view task 2
+[  688.08] leg done: executed 5 s vs twin 2 s; kappa = 1.385
+[  688.08] arrived view task 3
+[  718.30] departed view task 3
+[  738.69] leg done: executed 20 s vs twin 17 s; kappa = 1.376
+[  738.69] arrived view task 4
+[  740.71] battery-health event (BMS): usable energy reduced
+[  740.71] trigger
+[  743.56] replanned and resumed
+[  743.56] arrived view task 4
+[  763.91] trigger
+[  766.70] replanned and resumed
+[  766.70] arrived view task 4
+[  774.38] departed view task 4
+[ 1229.15] final descent
+[ 1303.15] done: 5/13 tasks, twin energy 1137 kJ (112.8 % of usable), 1292 s
+[ 1303.29] downloading ULog 2026-11-25T06:06:02Z (72.3 MB)
+[ 1479.08] ULog saved

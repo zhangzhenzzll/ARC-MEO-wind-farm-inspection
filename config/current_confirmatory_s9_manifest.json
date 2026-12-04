@@ -1,0 +1,12 @@
+{
+ "registered_utc": "2026-11-24T16:45:20Z",
+ "sha256": {
+  "python/run_current_confirmatory_v3.py": "7f319c1ef4b7aac415556e2541303423ab1cbd9b9f36a2593eef086fa6a68546",
+  "python/analyze_current_confirmatory_v3.py": "352d04259194b22991ef376f27103be096fef20af11e90990d7b2a76eb6bf2c1",
+  "protocol/CURRENT_CONFIRMATORY_S9_PROTOCOL.md": "fefd81529c4ef12b2a096aaf780fc706d116a4d5f210005852e14eb644d88a51"
+ },
+ "soft_sha256_at_registration": {
+  "python/revision_methods.py": "2f19cf8a2f95c22d1dfc2d934ccfba12ec98acdc4046e225af7b3713823ec155",
+  "python/site_zones.py": "e9e014480e43991e8beeea9e32bb6b2cd21e2c93e8864f873cd789891200d4b8"
+ }
+}

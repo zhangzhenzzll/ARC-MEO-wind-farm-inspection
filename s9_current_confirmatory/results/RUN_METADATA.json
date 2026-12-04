@@ -1,0 +1,40 @@
+{
+ "utc": "2026-11-24T16:55:22Z",
+ "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+ "platform": "Windows-10-10.0.19045-SP0",
+ "cpu_count": 12,
+ "workers": 8,
+ "verified": [
+  "protocol/CURRENT_CONFIRMATORY_S9_PROTOCOL.md",
+  "protocol/REVISION_RUN_V3_PROTOCOL.md",
+  "python/analyze_current_confirmatory_v3.py",
+  "python/arc_meo_v4.py",
+  "python/arc_meo_v5.py",
+  "python/communication_model.py",
+  "python/discrete_meo.py",
+  "python/energy_model_validation.py",
+  "python/evaluator_v3.py",
+  "python/exact_cardinality_v3.py",
+  "python/inspection_geometry.py",
+  "python/instance_certificate.py",
+  "python/ortools_isolated_v3.py",
+  "python/ortools_pickle_child.py",
+  "python/plot_convergence_v3.py",
+  "python/post_comm_audit_v3.py",
+  "python/post_robustness_v3.py",
+  "python/run_component_ablation_v3.py",
+  "python/run_current_confirmatory_v3.py",
+  "python/run_exact_small_validation.py",
+  "python/safe_geometry.py",
+  "python/scaled_instances.py",
+  "python/site_instances.py",
+  "python/site_tool.py",
+  "python/standard_alns.py",
+  "python/terrain_candidate.py",
+  "python/windfarm_model.py"
+ ],
+ "soft_sha256": {
+  "python/revision_methods.py": "2f19cf8a2f95c22d1dfc2d934ccfba12ec98acdc4046e225af7b3713823ec155",
+  "python/site_zones.py": "e9e014480e43991e8beeea9e32bb6b2cd21e2c93e8864f873cd789891200d4b8"
+ }
+}

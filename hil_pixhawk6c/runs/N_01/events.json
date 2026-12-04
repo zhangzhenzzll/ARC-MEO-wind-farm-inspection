@@ -1,0 +1,323 @@
+{
+ "scenario": "N",
+ "run": 1,
+ "replanning": true,
+ "t_mission_s": 1765.2576036453247,
+ "E_twin_J": 1497858.1632088604,
+ "E_twin_raw_J": 1610676.6569404958,
+ "E_cap_J": 1440000.0,
+ "energy_util": 1.0401792800061531,
+ "tasks_inspected": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "n_tasks": 13,
+ "landed_support": 6,
+ "replans": 3,
+ "planned": {
+  "planner_energy_J": 1086898.1773580837,
+  "planner_time_s": 1239.9047972697492,
+  "twin_energy_J": 1066173.8716500076,
+  "twin_time_s": 1174.2335870379773,
+  "twin_energy_unsimplified_J": 1066376.7439352567,
+  "twin_exec_energy_J": 1186774.6891599204,
+  "twin_exec_time_s": 1317.277619609476,
+  "note": "planner = evaluator-v3 cost matrices (local moves at 144 J/m); twin = power law on the exported (simplified) geometry; twin_exec = same law with the autopilot vertical speed limits; climbs/descents of the SIH altitude offset are not included"
+ },
+ "arrived": {
+  "0": 385.61703610420227,
+  "1": 422.01109647750854,
+  "2": 634.8368928432465,
+  "3": 669.2453923225403,
+  "4": 723.7588732242584,
+  "5": 760.3380546569824,
+  "6": 801.6476311683655,
+  "7": 835.8235771656036,
+  "8": 890.6330978870392,
+  "9": 926.8499736785889,
+  "10": 1093.848471403122,
+  "11": 1154.3551571369171
+ },
+ "departed": {
+  "0": 416.4434394836426,
+  "1": 453.6127562522888,
+  "2": 664.8393762111664,
+  "3": 699.6495532989502,
+  "4": 755.439829826355,
+  "5": 791.0721335411072,
+  "6": 831.4534504413605,
+  "7": 866.2251150608063,
+  "8": 921.6487107276917,
+  "9": 957.4445912837982,
+  "10": 1124.0594010353088,
+  "11": 1186.4714415073395
+ },
+ "alt_offset_m": 89.20240479679279,
+ "events": [
+  {
+   "t": 10.855962753295898,
+   "event": "mission uploaded",
+   "n_items": 93
+  },
+  {
+   "t": 11.056433916091919,
+   "event": "mission started",
+   "t_wall": 1795537668.260869
+  },
+  {
+   "t": 55.10235810279846,
+   "event": "takeoff point reached",
+   "kind": "takeoff_done"
+  },
+  {
+   "t": 396.6734700202942,
+   "event": "arrived view task 0",
+   "task": 0,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 427.4998733997345,
+   "event": "departed view task 0",
+   "task": 0,
+   "kind": "depart"
+  },
+  {
+   "t": 433.06753039360046,
+   "event": "arrived view task 1",
+   "task": 1,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 464.66919016838074,
+   "event": "departed view task 1",
+   "task": 1,
+   "kind": "depart"
+  },
+  {
+   "t": 645.8933267593384,
+   "event": "arrived view task 2",
+   "task": 2,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 675.89679646492,
+   "event": "departed view task 2",
+   "task": 2,
+   "kind": "depart"
+  },
+  {
+   "t": 680.302346944809,
+   "event": "arrived view task 3",
+   "task": 3,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 710.7059872150421,
+   "event": "departed view task 3",
+   "task": 3,
+   "kind": "depart"
+  },
+  {
+   "t": 734.8153071403503,
+   "event": "arrived view task 4",
+   "task": 4,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 766.4962637424469,
+   "event": "departed view task 4",
+   "task": 4,
+   "kind": "depart"
+  },
+  {
+   "t": 771.3944885730743,
+   "event": "arrived view task 5",
+   "task": 5,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 802.1285674571991,
+   "event": "departed view task 5",
+   "task": 5,
+   "kind": "depart"
+  },
+  {
+   "t": 812.7040650844574,
+   "event": "arrived view task 6",
+   "task": 6,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 842.5098843574524,
+   "event": "departed view task 6",
+   "task": 6,
+   "kind": "depart"
+  },
+  {
+   "t": 846.8800110816956,
+   "event": "arrived view task 7",
+   "task": 7,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 877.2815489768982,
+   "event": "departed view task 7",
+   "task": 7,
+   "kind": "depart"
+  },
+  {
+   "t": 901.6895318031311,
+   "event": "arrived view task 8",
+   "task": 8,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 932.7051446437836,
+   "event": "departed view task 8",
+   "task": 8,
+   "kind": "depart"
+  },
+  {
+   "t": 937.9064075946808,
+   "event": "arrived view task 9",
+   "task": 9,
+   "kind": "arrive",
+   "replans": 0
+  },
+  {
+   "t": 968.5010251998901,
+   "event": "departed view task 9",
+   "task": 9,
+   "kind": "depart"
+  },
+  {
+   "t": 1012.525820016861,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1368655.7457954814,
+   "pred_T": 1542.8958056578451,
+   "E_cap": 1440000.0
+  },
+  {
+   "t": 1016.575353384018,
+   "event": "replanned and resumed",
+   "kind": "replan",
+   "keep": [
+    11
+   ],
+   "support": 6,
+   "pred_E_new": 1345406.699289301,
+   "pred_T_new": 1507.4583056578451,
+   "feasible": true,
+   "dropped": [
+    12
+   ],
+   "latency_decision_s": 0.09098362922668457,
+   "latency_upload_s": 3.683192491531372,
+   "latency_total_s": 4.049533367156982,
+   "n_options": 15
+  },
+  {
+   "t": 1104.9049053192139,
+   "event": "arrived view task 10",
+   "task": 10,
+   "kind": "arrive",
+   "replans": 1
+  },
+  {
+   "t": 1135.1158349514008,
+   "event": "departed view task 10",
+   "task": 10,
+   "kind": "depart"
+  },
+  {
+   "t": 1138.3248183727264,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1368142.8599708464,
+   "pred_T": 1535.523132376567,
+   "E_cap": 1440000.0
+  },
+  {
+   "t": 1142.2502806186676,
+   "event": "replanned and resumed",
+   "kind": "replan",
+   "keep": [],
+   "support": 6,
+   "pred_E_new": 1368142.8599708464,
+   "pred_T_new": 1535.523132376567,
+   "feasible": false,
+   "dropped": [
+    12
+   ],
+   "latency_decision_s": 0.05936884880065918,
+   "latency_upload_s": 2.933243989944458,
+   "latency_total_s": 3.925462245941162,
+   "n_options": 5
+  },
+  {
+   "t": 1162.7038090229034,
+   "event": "trigger",
+   "kind": "trigger",
+   "pred_E": 1373719.6262631563,
+   "pred_T": 1544.627510700565,
+   "E_cap": 1440000.0
+  },
+  {
+   "t": 1165.4105699062347,
+   "event": "replanned and resumed",
+   "kind": "replan",
+   "keep": [],
+   "support": 6,
+   "pred_E_new": 1373719.6262631563,
+   "pred_T_new": 1544.6275107005647,
+   "feasible": false,
+   "dropped": [
+    12
+   ],
+   "latency_decision_s": 0.11365127563476562,
+   "latency_upload_s": 2.455686330795288,
+   "latency_total_s": 2.706760883331299,
+   "n_options": 5
+  },
+  {
+   "t": 1165.411591053009,
+   "event": "arrived view task 11",
+   "task": 11,
+   "kind": "arrive",
+   "replans": 3
+  },
+  {
+   "t": 1197.5278754234314,
+   "event": "departed view task 11",
+   "task": 11,
+   "kind": "depart"
+  },
+  {
+   "t": 1683.6807749271393,
+   "event": "final descent",
+   "kind": "landing",
+   "E_used": 1497858.1632088604,
+   "t_land_planned": 0.10354537478173953
+  }
+ ]
+}

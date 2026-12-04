@@ -1,0 +1,3 @@
+hypothesis,ref,comparator,blocks,both_feasible,feasible_only_current,feasible_only_without,p_feasibility,current_better,without_better,ties,p,rank_biserial,p_sign,var_part_impr_median_pct,var_part_impr_mean_pct,var_part_impr_HL_pct,objective_diff_mean,p_holm,confirmed
+H1 current @10%,ARC-MEO v5 @10%,v5 without current @10%,90,87,1,2,1.0,66,20,1,2.144148436339946e-08,0.6952686447473937,6.669778822829637e-07,2.282388124213016,2.631958492149045,2.531820880913667,0.24182382520515894,4.288296872679892e-08,True
+H2 current @100%,ARC-MEO v5,v5 without current,90,89,0,1,1.0,60,20,9,1.7275604321367365e-05,0.5530864197530864,8.580559867049611e-06,0.32735199502062273,1.0551537908504875,0.7293969652662234,0.10016813058238076,1.7275604321367365e-05,True

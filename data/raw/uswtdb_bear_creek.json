@@ -1,0 +1,349 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 102100, 
+    "latestWkid" : 3857
+  }, 
+  "fields" : [
+    {
+      "name" : "case_id", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "case_id", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_name", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "p_name", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_year", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "p_year", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_tnum", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "p_tnum", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "p_cap", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "p_cap", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_manu", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "t_manu", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_model", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "t_model", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 254, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_cap", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "t_cap", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_hh", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "t_hh", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_rd", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "t_rd", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_ttlh", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "t_ttlh", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "t_conf_loc", 
+      "type" : "esriFieldTypeInteger", 
+      "alias" : "t_conf_loc", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "xlong", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "xlong", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "ylat", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "ylat", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "case_id" : 3069782, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.761642, 
+        "ylat" : 41.235184
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069789, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.744621, 
+        "ylat" : 41.237854
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3017496, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.7677, 
+        "ylat" : 41.232292
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069791, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.737732, 
+        "ylat" : 41.244194
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069783, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.753326, 
+        "ylat" : 41.236263
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3017499, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.746895, 
+        "ylat" : 41.236992
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3074132, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.741669, 
+        "ylat" : 41.237862
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069788, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.750443, 
+        "ylat" : 41.236687
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069785, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.763954, 
+        "ylat" : 41.233406
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069787, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.756187, 
+        "ylat" : 41.235924
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069786, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.758545, 
+        "ylat" : 41.2351
+      }
+    }, 
+    {
+      "attributes" : {
+        "case_id" : 3069790, 
+        "p_name" : "Bear Creek", 
+        "p_year" : 2006, 
+        "p_tnum" : 12, 
+        "p_cap" : 24, 
+        "t_manu" : "Gamesa", 
+        "t_model" : "G87-2.0", 
+        "t_cap" : 2000, 
+        "t_hh" : 78, 
+        "t_rd" : 87, 
+        "t_ttlh" : 121.6, 
+        "t_conf_loc" : 3, 
+        "xlong" : -75.740303, 
+        "ylat" : 41.243122
+      }
+    }
+  ]
+}

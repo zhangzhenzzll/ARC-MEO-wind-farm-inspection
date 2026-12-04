@@ -1,0 +1,31 @@
+{
+ "derived_from": "north_sky_river",
+ "zone": 7,
+ "zones_in_site": 9,
+ "turbines": 13,
+ "turbine_ids": [
+  "T036",
+  "T042",
+  "T044",
+  "T053",
+  "T060",
+  "T062",
+  "T068",
+  "T071",
+  "T072",
+  "T081",
+  "T083",
+  "T085",
+  "T087"
+ ],
+ "turbine_diagonal_m": 2957.8,
+ "bbox_wgs84": {
+  "west": -118.19629,
+  "east": -118.16119,
+  "south": 35.3155,
+  "north": 35.3445
+ },
+ "rule": "median bisection until diagonal <= 4000 m",
+ "parent_registration_sha256": "0e78582c8d2ffd6dc07d55d3433887594e4918f26fdb6213431de73d08fe8f8d",
+ "parent_turbines_sha256": "b993078580bc6cf99c230d091665bf46a65267779fa7d73d02a3f3376d7ce288"
+}

@@ -1,0 +1,3 @@
+family,comparator,blocks,ref_wins,ref_losses,ties,mean_diff_comparator_minus_ref,variable_part_improvement_pct,energy_saving_kJ,rank_biserial,p,p_holm
+current ablation (100% budget),v5 without current,27,22,4,1,0.20870018603093854,726.1413770579564,178.6015855491009,0.7150997150997151,0.0014353518469266875,0.0014353518469266875
+current ablation (10% budget),v5 without current @10%,27,27,0,0,0.3569639929113243,76.9490945958589,316.68149188712266,1.0,1.4901161193847656e-08,2.9802322387695312e-08

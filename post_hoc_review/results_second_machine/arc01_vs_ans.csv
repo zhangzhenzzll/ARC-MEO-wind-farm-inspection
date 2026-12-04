@@ -1,0 +1,4 @@
+suite,joint,arc01_better,arc01_worse,tie,p,mean_rel_pct,median_rel_pct,feas_only_arc01,feas_only_ans,runtime_arc01_s,runtime_ans_s
+Held-out farms (S2),306,283,21,2,4.03411712965164e-46,6.43,4.28,28,4,2.3,8.8
+Locust Ridge (S1),90,88,2,0,3.7629090678531754e-16,6.81,7.5,0,0,5.7,16.9
+Bear Creek (S6),27,27,0,0,1.4901161193847656e-08,6.83,7.0,0,0,10.2,27.5

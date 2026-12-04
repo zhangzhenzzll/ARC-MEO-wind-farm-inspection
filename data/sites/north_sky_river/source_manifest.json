@@ -1,0 +1,40 @@
+{
+  "generated_utc": "2026-11-03T03:28:47Z",
+  "site": "North Sky River, CA, USA",
+  "role": "new held-out site for the revision; selected and hashed before any optimisation run",
+  "bbox_wgs84": {
+    "west": -118.23669,
+    "south": 35.28579,
+    "east": -118.14979,
+    "north": 35.3816
+  },
+  "turbines": {
+    "source": "USWTDB",
+    "url": "https://energy.usgs.gov/api/uswtdb/v1/turbines?p_name=eq.North+Sky+River&t_state=eq.CA",
+    "count": 100,
+    "license": "USGS/DOE public data"
+  },
+  "dem": {
+    "source": "USGS 3DEP Elevation ImageServer",
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-118.23669000%2C35.28579000%2C-118.14979000%2C35.38160000&bboxSR=4326&imageSR=4326&size=317%2C425&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "shape": [
+      425,
+      317
+    ],
+    "resolution_target_m": 25.0,
+    "units": "metres above sea level",
+    "license": "USGS public domain"
+  },
+  "roads": {
+    "source": "OpenStreetMap",
+    "url": "https://overpass-api.de/api/interpreter (query: [out:xml][timeout:180];way[\"highway\"](35.28579,-118.23669,35.3816,-118.14979);(._;>;);out body;)",
+    "way_count": 132,
+    "license": "Open Database License (ODbL)",
+    "attribution": "(c) OpenStreetMap contributors"
+  },
+  "truth_boundary": [
+    "Every turbine anchor is a real USWTDB record.",
+    "Inspection viewpoints are deterministic simulation tasks (evaluator v2).",
+    "Candidate support sites are derived from OSM vertices and DEM slope."
+  ]
+}
